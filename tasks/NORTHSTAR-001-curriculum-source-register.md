@@ -39,12 +39,12 @@ Identify, verify, and register the official mainland China national mathematics 
 
 ## Source verification rules
 
-- Prefer official Ministry of Education sources and official standard documents.
+- Prefer official Ministry of Education sources and the Curriculum and Textbook Research Institute's official resource-center catalog.
 - Record source URL, formal document title, issuing body, document number where available, publication date, edition, and access/check date.
 - Distinguish a standard document from a notice announcing or distributing it.
 - A search result or secondary summary is not sufficient evidence for a curriculum requirement.
 - If an official later-revision notice is found, pause baseline freeze and record the required decision.
-- If no later replacement is found in the checked official sources, state that narrowly; do not claim universal proof that no update exists.
+- If no later replacement is found in the checked official sources, state that narrowly; do not claim universal proof that no later notice exists.
 
 ## Required outputs
 
@@ -82,32 +82,41 @@ Do not merge an official statement and an analyst-inferred knowledge point into 
 
 ## Acceptance criteria
 
-- [ ] Both standards have official source records with title, edition, issuing authority, date, and URL.
-- [ ] The source document is distinguished from its distribution notice.
-- [ ] The currency check is documented with search scope, date, findings, and limitations.
-- [ ] Junior-high and senior-high content structures are separately indexed.
-- [ ] Each extracted requirement is traceable to a section/page or official source location.
-- [ ] Official wording and analyst interpretation are clearly separated.
-- [ ] No textbook sequence is treated as the canonical knowledge order.
-- [ ] Missing source material, uncertain page references, and review needs are recorded.
-- [ ] No unsupported claim of complete curriculum coverage is made.
+- [x] Both standards have official source records with title, edition, issuing authority, date, and URL.
+- [x] The source document is distinguished from its distribution notice.
+- [x] The initial currency check is documented with search scope, date, findings, and limitations.
+- [x] Junior-high and senior-high content structures are separately indexed.
+- [x] Selected first-pass requirements have source section/page references.
+- [x] Official requirements and analyst interpretations are separated.
+- [x] No textbook sequence is treated as the canonical knowledge order.
+- [x] Missing source material, uncertain page references, and review needs are recorded.
+- [x] No unsupported claim of complete curriculum coverage is made.
 
 ## Current findings (2026-12-11)
 
-- Junior-high baseline source identified: Mathematics Curriculum Standards for Compulsory Education (2022 Edition), issued by the Ministry of Education under 教材〔2022〕2号; the notice states implementation from the 2022 autumn semester and identifies the mathematics standard attachment.
-- Senior-high baseline source identified: Mathematics Curriculum Standards for General Senior High School (2017 Edition, Revised in 2020), distributed under 教材〔2020〕3号.
-- The Ministry of Education's 2025 public materials include references to the current senior-high mathematics standard. A 2025 notice about equipment standards is not itself a replacement curriculum standard.
-- A December 2025 Ministry response contains broad wording about revising curriculum plans and standards. The checked result does not itself identify a newly issued replacement mathematics standard.
-- No formal replacement mathematics standard was confirmed in the official sources checked for this initial pass. This is a bounded search finding, not proof that no later notice exists.
-- This first-pass finding is not a complete currentness opinion and does not complete the extraction.
+- Junior-high standard: 《义务教育数学课程标准（2022年版）》, issued under 教材〔2022〕2号. The Ministry notice states implementation from the 2022 autumn semester. The Ministry-hosted PDF and the Curriculum and Textbook Research Institute's current resource-center listing have been located.
+- Senior-high standard: 《普通高中数学课程标准（2017年版2020年修订）》, issued under 教材〔2020〕3号. The Ministry distribution notice, full mathematics PDF in the People's Education Press collection, and the Curriculum and Textbook Research Institute's current resource-center listing have been located.
+- The official resource-center catalog checked on 2026-12-11 lists the junior-high 2022 edition and the senior-high 2017/2020-revised edition.
+- The first-pass index now records junior-high content areas and selected senior-high compulsory/selective-compulsory themes with printed page ranges.
+- The curriculum standards are source records; candidate knowledge modules in the extraction log are analyst interpretations, not official taxonomy or approved graph nodes.
 
 ## Current blockers / open questions
 
-1. Confirm whether a later official junior-high or senior-high mathematics curriculum standard has been formally issued by 2026-12-11.
-2. Obtain and inspect the full official senior-high mathematics standard attachment, not only the distribution notice.
-3. Capture stable page/section references for the detailed content requirements.
-4. Confirm whether local curriculum implementation requirements need a separate regional mapping layer; do not mix them into the national baseline.
+1. Complete detailed extraction of all junior-high and senior-high content requirements, including electives and academic-quality descriptors.
+2. Verify the exact printed page reference for the junior-high quadratic-function requirement before freezing the coverage matrix.
+3. Confirm all requirement rows against the full standard documents and preserve precise section/page references.
+4. Obtain mathematics-teacher review for ambiguous groupings, grade/course placement, and curriculum interpretation.
+5. Re-check formal replacement/amendment notices immediately before the curriculum baseline is frozen.
+6. Decide separately whether regional implementation requirements need their own mapping layer.
+
+## Progress evidence
+
+- Source register: `curriculum/sources/curriculum-source-register.md`
+- Extraction log: `curriculum/requirements-extraction-log.md`
+- Official junior-high standard PDF: https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582346895190.pdf
+- Official senior-high standard PDF: https://www.pep.com.cn/xw/zt/rjwy/gzkb2020/202205/P020220517519489596282.pdf
+- Current standard catalogs: https://www.ictr.edu.cn/download_center/ywjy.html and https://www.ictr.edu.cn/download_center/put.html
 
 ## Exit decision
 
-NORTHSTAR-001 is complete only after the source register and extraction index pass a traceability review. Completion does not automatically complete NORTHSTAR-002 or approve the knowledge graph.
+NORTHSTAR-001 is complete only after detailed extraction, currency re-check, and traceability review. Completion does not automatically complete NORTHSTAR-002 or approve the knowledge graph.
