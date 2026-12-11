@@ -1,459 +1,475 @@
-# TASK-002-A — Quadratic Function Diagnostic and Transfer Test Set v0.1
+# TASK-002-A：二次函数诊断与迁移测试集 v0.2（中文版）
 
-- **Task ID**: TASK-002-A
-- **Status**: Draft for expert review and pilot
-- **Parent task**: TASK-002
-- **Date**: 2026-12-11
-- **Scope**: Quadratic functions in vertex form; diagnostic and transfer assessment
-- **Important**: Researcher-authored draft. Not yet piloted with students or independently reviewed by a mathematics teacher.
+- **任务编号**：TASK-002-A
+- **版本**：v0.2
+- **状态**：中文版初稿，待中国高中数学教师审核及学生试测
+- **所属任务**：TASK-002
+- **日期**：2026-12-11
+- **适用场景**：面向中国学校高中生的二次函数学习研究
+- **说明**：本测试集由研究阶段编制，尚未经过一线高中数学教师独立审核，也未进行学生试测。不得作为标准化测验或学生能力诊断结论使用。
 
-## 1. Purpose
+## 1. 测试目的
 
-Create a bounded assessment instrument to observe how students understand, represent, apply, and transfer quadratic-function relationships.
+观察学生对二次函数的概念、参数与图像关系、图像变化预测、问题应用和知识迁移的表现，进一步识别学生在数学学习过程中可能遇到的困难。
 
-The assessment distinguishes final-answer correctness, mathematical explanation, representation mapping, strategy selection, and dependence on graph, hint, or worked-example support. It is not a standardized test, psychometric instrument, or measure of general mathematical ability.
+本测试集分别记录：
+- 最终答案是否正确；
+- 是否能解释数学关系；
+- 能否在文字、代数式、图像和情境之间转换；
+- 能否选择合适的解题策略；
+- 是否依赖图像、提示或例题。
 
-## 2. Assessment architecture
+本测试集不是标准化考试、心理测量工具，也不能单独用于判断学生整体数学能力。
 
-There are 15 item blueprints, each with two parallel numerical/contextual forms (A and B). This creates two 15-item forms, not a 30-item test administered in one sitting.
+## 2. 测试结构
 
-| Item range | Construct | Count | Support condition |
+共设计 15 个题型蓝图，每个题型提供 A、B 两道数值或情境不同的平行题。因此形成 A、B 两套各 15 题的试卷，不是一次完成 30 题。
+
+| 题号 | 测试维度 | 题数 | 辅助条件 |
 |---|---|---:|---|
-| Q01–Q02 | Concept understanding | 2 | No dynamic graph; expression only |
-| Q03–Q05 | Parameter–graph relationship | 3 | Static coordinate grid may be provided; no slider |
-| Q06–Q07 | Graph-change prediction | 2 | No dynamic graph; prediction before any reveal |
-| Q08–Q09 | Standard application | 2 | No graph, hints, or worked example |
-| Q10–Q12 | Near transfer | 3 | No graph, hints, or worked example |
-| Q13–Q15 | Far transfer | 3 | No graph, hints, or worked example |
+| Q01–Q02 | 概念理解 | 2 | 不提供动态图像，仅给出解析式 |
+| Q03–Q05 | 参数与图像关系 | 3 | 可提供静态坐标系，不允许拖动参数 |
+| Q06–Q07 | 图像变化预测 | 2 | 先预测，不展示动态变化结果 |
+| Q08–Q09 | 标准题应用 | 2 | 不提供图像、提示或例题 |
+| Q10–Q12 | 近迁移 | 3 | 不提供图像、提示或例题 |
+| Q13–Q15 | 远迁移 | 3 | 不提供图像、提示或例题 |
 
-**Primary outcome:** Q13–Q15 performance without graph assistance, hints, worked examples, or answer feedback. Report these items separately as well as together; three items alone are not a reliable high-stakes measure.
+**主要结果指标：** Q13–Q15 在没有图像辅助、提示、例题和答案反馈的条件下的表现。必须同时报告每道题的结果，不能只报告三题平均分；三道题不足以构成可靠的高风险个体测量。
 
-## 3. Administration rules
+## 3. 测试实施规则
 
-1. Administer Form A or Form B as the pre-test, and the other form as the post-test. Counterbalance form order across participants where possible.
-2. Do not show the same numerical item in both pre- and post-tests.
-3. Use the same time limit, instructions, and support conditions across forms.
-4. Do not provide correctness feedback during either assessment.
-5. For Q03–Q05, a plain static coordinate grid can be provided. No dynamic manipulation or slider is allowed.
-6. For Q06–Q07, collect the prediction before revealing or drawing any graph. The administrator must not reveal the result during the test.
-7. For Q08–Q15, no graphing tool, graph image, hints, worked example, or answer feedback is allowed.
-8. Ask students to show their reasoning. Do not coach them toward a particular method.
-9. Record whether the student used an algebraic, verbal, tabular, or sketch-based strategy.
-10. If a student has not learned a prerequisite (for example, completing the square or solving a quadratic equation), record that fact. Do not silently classify a prerequisite gap as a graph-understanding failure.
+1. 前测使用 A 卷或 B 卷，后测使用另一套；条件允许时，在不同学生之间平衡 A→B 和 B→A 的顺序。
+2. 前后测不得重复完全相同的数值题。
+3. 两套试卷应使用相同的作答时间、指导语和辅助条件。
+4. 测试过程中不反馈答案正误。
+5. Q03–Q05 可以提供普通静态坐标系，但不得提供动态参数控制。
+6. Q06–Q07 必须先记录学生预测，再允许研究人员展示或绘制图像；正式测试期间不揭示正确结果。
+7. Q08–Q15 不允许使用绘图工具、图像、提示、例题或答案反馈。
+8. 要求学生尽量写出推理过程；研究人员不得诱导学生采用指定方法。
+9. 记录学生采用的策略：代数推导、文字解释、列表、草图或其他方法。
+10. 如果学生尚未学习某项前置知识（例如配方法或一元二次方程求解），应单独记录，不得直接将前置知识缺失归因为数形结合能力不足。
 
-## 4. Common scoring rubric
+## 4. 通用评分标准
 
-Score each item from 0 to 2. Maximum total: 30 points per form.
+每题 0–2 分，每套试卷满分 30 分。
 
-- **0 — Not demonstrated:** Incorrect, blank, or reasoning does not show the target relationship.
-- **1 — Partially demonstrated:** Correct core idea or partial result, but explanation, calculation, or interpretation is incomplete; alternatively, correct answer with no usable reasoning where reasoning is essential.
-- **2 — Demonstrated:** Correct result and sufficient reasoning for the target construct. Equivalent valid methods receive full credit.
+- **0 分：未体现目标能力。** 答案错误、空白，或推理没有体现本题考查的数学关系。
+- **1 分：部分体现。** 核心想法或部分结果正确，但解释、计算或结论不完整；对于明确要求解释的题目，仅有答案而没有可识别的推理，也可评 1 分。
+- **2 分：充分体现。** 结果正确，且推理足以说明目标数学关系。等价的正确方法均可得满分。
 
-For each response, also code separately:
-- Answer correctness (0/1).
-- Relationship/explanation quality (0/1).
-- Strategy selection (0/1).
-- Support required (none / repeated instruction / content hint / worked example / graph assistance).
+每份作答还应单独记录以下观察标签，不计入总分：
+- 答案正确性：0/1；
+- 数学关系解释：0/1；
+- 解题策略选择：0/1；
+- 所需辅助：无 / 重复说明 / 内容提示 / 例题 / 图像辅助。
 
-These codes are observational tags, not additional points. For items where a single numeric answer is the target, a correct answer with no explanation may receive 2 if the item explicitly tests computation rather than explanation. Item notes below override this default where stated.
+对于只考查数值计算的题目，如果题目没有要求解释，正确答案可以得 2 分。具体题目说明优先于通用规则。
 
-## 5. Item specifications
+## 5. 题目设计
 
-### Q01 — Interpret vertex form (Concept understanding)
+### Q01：理解二次函数顶点式（概念理解）
 
-**Target:** Interpret y = a(x-h)^2+k and distinguish the roles of a, h, and k.
+**考查目标：** 理解二次函数顶点式 y=a(x-h)^2+k，区分 a、h、k 的作用。
 
-**Form A:** For y = 2(x-3)^2-5, state the vertex, axis of symmetry, opening direction, and minimum or maximum value.
+**A 卷题目：** 已知函数 y=2(x-3)^2-5，写出它的顶点坐标、对称轴、开口方向，以及函数的最小值或最大值。
 
-**Form B:** For y = -0.5(x+2)^2+4, state the vertex, axis of symmetry, opening direction, and minimum or maximum value.
+**B 卷题目：** 已知函数 y=-0.5(x+2)^2+4，写出它的顶点坐标、对称轴、开口方向，以及函数的最小值或最大值。
 
-**Expected answer:**
-- A: vertex (3,-5); axis x=3; opens upward; minimum value -5.
-- B: vertex (-2,4); axis x=-2; opens downward; maximum value 4.
+**参考答案：**
+- A：顶点 (3,-5)，对称轴 x=3，开口向上，最小值为 -5。
+- B：顶点 (-2,4)，对称轴 x=-2，开口向下，最大值为 4。
 
-**Expected reasoning:** In vertex form, vertex is (h,k); sign of a determines opening direction; the vertex gives the minimum when a>0 and maximum when a<0.
+**预期推理：** 顶点式中的顶点为 (h,k)；a 的正负决定开口方向；a>0 时顶点处取得最小值，a<0 时顶点处取得最大值。
 
-**Common errors:** Reporting vertex as (-h,k); confusing h with the y-coordinate; saying positive a opens downward; confusing vertex y-coordinate with x-coordinate.
+**常见错误：** 将顶点写成 (-h,k)；混淆 h 与纵坐标；认为 a>0 时开口向下；把顶点横坐标当成函数最值。
 
-**Scoring:** 2 = all four features correct with parameter interpretation; 1 = vertex and at least one other feature correct, or all answers correct without coherent interpretation; 0 = vertex/roles fundamentally misread.
+**评分：** 2 分：四项均正确，并能说明参数含义；1 分：顶点和至少一项其他性质正确，或答案正确但解释不清；0 分：对顶点式结构或参数含义存在根本性误解。
 
-**Support:** No graph.
+**辅助条件：** 不提供图像。
 
-### Q02 — Isolate the effect of k (Concept understanding)
+### Q02：识别参数 k 的作用（概念理解）
 
-**Target:** Understand vertical translation while other parameters remain fixed.
+**考查目标：** 理解其他参数不变时，k 改变引起的上下平移。
 
-**Form A:** Compare f(x)=(x-1)^2+2 and g(x)=(x-1)^2-3. What changes and what stays the same?
+**A 卷题目：** 比较 f(x)=(x-1)^2+2 与 g(x)=(x-1)^2-3。两个函数的图像有什么变化？哪些性质保持不变？
 
-**Form B:** Compare f(x)=-2(x+2)^2+5 and g(x)=-2(x+2)^2-1. What changes and what stays the same?
+**B 卷题目：** 比较 f(x)=-2(x+2)^2+5 与 g(x)=-2(x+2)^2-1。两个函数的图像有什么变化？哪些性质保持不变？
 
-**Expected answer:**
-- A: g is f shifted down 5 units; same shape, opening, axis x=1; vertex changes from (1,2) to (1,-3).
-- B: g is f shifted down 6 units; same shape, opening, axis x=-2; vertex changes from (-2,5) to (-2,-1).
+**参考答案：**
+- A：g 的图像由 f 的图像向下平移 5 个单位得到；形状、开口方向、对称轴 x=1 不变；顶点由 (1,2) 变为 (1,-3)。
+- B：g 的图像由 f 的图像向下平移 6 个单位得到；形状、开口方向、对称轴 x=-2 不变；顶点由 (-2,5) 变为 (-2,-1)。
 
-**Expected reasoning:** Only the constant outside the squared term changes, so the graph translates vertically by the difference in k.
+**预期推理：** 只有平方项外的常数 k 发生变化，因此图像沿 y 轴方向平移，平移距离等于 k 的变化量绝对值。
 
-**Common errors:** Calling it a horizontal shift; claiming width or opening changes; measuring shift from the wrong direction.
+**常见错误：** 认为图像左右平移；认为开口或宽窄发生变化；平移方向判断错误。
 
-**Scoring:** 2 = correct direction and distance plus at least one invariant; 1 = correct direction or invariant but incomplete distance/explanation; 0 = identifies the wrong transformation.
+**评分：** 2 分：方向、距离正确，并指出至少一项不变性质；1 分：方向或不变性质正确，但距离或解释不完整；0 分：判断为错误的变换类型。
 
-**Support:** No graph.
+**辅助条件：** 不提供图像。
 
-### Q03 — Compare sign and magnitude of a (Parameter–graph relationship)
+### Q03：比较 a 的正负与绝对值（参数与图像关系）
 
-**Target:** Relate sign and absolute value of a to opening and width.
+**考查目标：** 理解 a 的符号和绝对值分别如何影响开口方向与开口大小。
 
-**Form A:** Compare f(x)=0.5(x-2)^2+1 and g(x)=-2(x-2)^2+1. State what is the same and what differs in their graphs.
+**A 卷题目：** 比较 f(x)=0.5(x-2)^2+1 与 g(x)=-2(x-2)^2+1，说明两个图像有哪些相同点和不同点。
 
-**Form B:** Compare f(x)=-0.5(x+1)^2-2 and g(x)=2(x+1)^2-2. State what is the same and what differs.
+**B 卷题目：** 比较 f(x)=-0.5(x+1)^2-2 与 g(x)=2(x+1)^2-2，说明两个图像有哪些相同点和不同点。
 
-**Expected answer:**
-- A: same vertex (2,1) and axis x=2; f opens up and is wider than the standard parabola; g opens down and is narrower because |a|=2 is larger.
-- B: same vertex (-1,-2) and axis x=-1; f opens down and is wider; g opens up and is narrower.
+**参考答案：**
+- A：顶点均为 (2,1)，对称轴均为 x=2；f 开口向上且比 y=x^2 更宽，g 开口向下且更窄。
+- B：顶点均为 (-1,-2)，对称轴均为 x=-1；f 开口向下且较宽，g 开口向上且较窄。
 
-**Expected reasoning:** The sign of a controls opening direction. For the same vertex form, larger |a| produces a narrower/steeper parabola.
+**预期推理：** a 的正负决定开口方向；在顶点位置相同的情况下，|a| 越大，抛物线越窄、越陡。
 
-**Common errors:** Saying negative a means wider; treating sign and width as the same property; overlooking unchanged vertex.
+**常见错误：** 认为 a<0 就一定更宽；把开口方向和开口大小混为一谈；忽略顶点不变。
 
-**Scoring:** 2 = correctly identifies invariants, opening, and width; 1 = gets opening or width but misses another key relation; 0 = no valid relationship.
+**评分：** 2 分：正确指出相同性质、开口方向和宽窄变化；1 分：开口方向或宽窄判断正确，但遗漏其他关键关系；0 分：没有体现正确关系。
 
-**Support:** Static coordinate grid optional; no dynamic graph.
+**辅助条件：** 可提供静态坐标系，不提供动态图像。
 
-### Q04 — Interpret h as horizontal position (Parameter–graph relationship)
+### Q04：理解 h 对图像水平位置的影响（参数与图像关系）
 
-**Target:** Understand the sign inside (x-h) and horizontal translation.
+**考查目标：** 理解 (x-h) 中符号与顶点横坐标之间的关系，以及图像的水平平移。
 
-**Form A:** Compare f(x)=(x-4)^2+1 with g(x)=(x+1)^2+1. Describe the translation and the vertices.
+**A 卷题目：** 比较 f(x)=(x-4)^2+1 与 g(x)=(x+1)^2+1，说明图像的平移方向、距离和两个顶点坐标。
 
-**Form B:** Compare f(x)=2(x+3)^2-2 with g(x)=2(x-2)^2-2. Describe the translation and the vertices.
+**B 卷题目：** 比较 f(x)=2(x+3)^2-2 与 g(x)=2(x-2)^2-2，说明图像的平移方向、距离和两个顶点坐标。
 
-**Expected answer:**
-- A: vertex moves from (4,1) to (-1,1), a shift left 5 units.
-- B: vertex moves from (-3,-2) to (2,-2), a shift right 5 units.
+**参考答案：**
+- A：顶点由 (4,1) 变为 (-1,1)，图像向左平移 5 个单位。
+- B：顶点由 (-3,-2) 变为 (2,-2)，图像向右平移 5 个单位。
 
-**Expected reasoning:** Vertex x-coordinate is h; the sign inside parentheses is opposite the vertex x-coordinate.
+**预期推理：** 顶点横坐标为 h；括号内 x 的常数项符号与顶点横坐标相反。
 
-**Common errors:** Reading (x+1) as h=1; describing a vertical translation; changing the y-coordinate.
+**常见错误：** 将 (x+1) 中的 h 读作 1；误判为上下平移；错误改变纵坐标。
 
-**Scoring:** 2 = both vertices and direction/distance correct; 1 = direction or vertices partly correct; 0 = misunderstands horizontal role/sign.
+**评分：** 2 分：两个顶点及方向、距离均正确；1 分：方向或顶点部分正确；0 分：不理解 h 的水平位置作用或符号关系。
 
-**Support:** Static coordinate grid optional.
+**辅助条件：** 可提供静态坐标系。
 
-### Q05 — Interpret k and preserve graph properties (Parameter–graph relationship)
+### Q05：理解 k 的变化及图像不变量（参数与图像关系）
 
-**Target:** Identify what changes under a vertical translation and what remains invariant.
+**考查目标：** 识别上下平移中发生变化的性质和保持不变的性质。
 
-**Form A:** f(x)=2(x+2)^2+3 and g(x)=2(x+2)^2-1. State the vertex of each graph and list two properties that remain unchanged.
+**A 卷题目：** 已知 f(x)=2(x+2)^2+3，g(x)=2(x+2)^2-1。写出两个图像的顶点坐标，并列出至少两个保持不变的性质。
 
-**Form B:** f(x)=-3(x-1)^2-4 and g(x)=-3(x-1)^2+2. State the vertex of each graph and list two properties that remain unchanged.
+**B 卷题目：** 已知 f(x)=-3(x-1)^2-4，g(x)=-3(x-1)^2+2。写出两个图像的顶点坐标，并列出至少两个保持不变的性质。
 
-**Expected answer:**
-- A: vertices (-2,3) and (-2,-1); unchanged opening direction, width, and axis x=-2; g is 4 units lower.
-- B: vertices (1,-4) and (1,2); unchanged opening direction, width, and axis x=1; g is 6 units higher.
+**参考答案：**
+- A：顶点分别为 (-2,3)、(-2,-1)；开口方向、开口大小、对称轴 x=-2 不变；g 的图像比 f 向下平移 4 个单位。
+- B：顶点分别为 (1,-4)、(1,2)；开口方向、开口大小、对称轴 x=1 不变；g 的图像比 f 向上平移 6 个单位。
 
-**Expected reasoning:** Same a and h mean same shape and axis; only k changes.
+**预期推理：** a 和 h 相同，说明开口方向、开口大小和对称轴不变；只有 k 变化。
 
-**Common errors:** Claiming axis changes; confusing vertical shift with change in width; incorrect shift distance.
+**常见错误：** 认为对称轴发生变化；将上下平移误认为开口大小变化；平移距离计算错误。
 
-**Scoring:** 2 = vertices and two invariants correct; 1 = vertices correct but invariants incomplete, or correct invariants with one vertex error; 0 = no meaningful interpretation.
+**评分：** 2 分：顶点正确且指出两个不变量；1 分：顶点正确但不变量不完整，或不变量正确但有一个顶点错误；0 分：没有形成有效解释。
 
-**Support:** Static coordinate grid optional.
+**辅助条件：** 可提供静态坐标系。
 
-### Q06 — Predict a vertical shift before seeing it (Graph-change prediction)
+### Q06：预测 k 改变后的图像（图像变化预测）
 
-**Target:** Predict the result of changing k.
+**考查目标：** 在不看图像的情况下预测 k 改变后的图像性质。
 
-**Form A:** A graph is y=-(x-1)^2+2. Without drawing it, predict the vertex, opening direction, and range after changing the equation to y=-(x-1)^2-1.
+**A 卷题目：** 已知二次函数 y=-(x-1)^2+2。在不画图的情况下，预测将解析式改为 y=-(x-1)^2-1 后，顶点坐标、开口方向和值域分别是什么？
 
-**Form B:** A graph is y=2(x+2)^2-3. Predict the vertex, opening direction, and range after changing it to y=2(x+2)^2+1.
+**B 卷题目：** 已知二次函数 y=2(x+2)^2-3。预测将解析式改为 y=2(x+2)^2+1 后，顶点坐标、开口方向和值域分别是什么？
 
-**Expected answer:**
-- A: vertex changes from (1,2) to (1,-1); opens down; range y≤-1.
-- B: vertex changes from (-2,-3) to (-2,1); opens up; range y≥1.
+**参考答案：**
+- A：顶点由 (1,2) 变为 (1,-1)，开口向下，值域为 y≤-1。
+- B：顶点由 (-2,-3) 变为 (-2,1)，开口向上，值域为 y≥1。
 
-**Expected reasoning:** Only k changes; graph translates vertically, while a and h preserve opening and horizontal position.
+**预期推理：** 只有 k 改变，图像发生上下平移；a 和 h 不变，因此开口方向和顶点横坐标不变。
 
-**Common errors:** Shifting horizontally; keeping old range boundary; reversing inequality direction.
+**常见错误：** 误判为左右平移；仍使用原来的值域边界；值域不等号方向错误。
 
-**Scoring:** 2 = new vertex, opening, and range all correct with valid prediction; 1 = vertex correct but range/opening incomplete; 0 = prediction does not reflect k change.
+**评分：** 2 分：新顶点、开口方向和值域均正确，并有合理预测过程；1 分：顶点正确，但开口方向或值域不完整；0 分：预测没有体现 k 的作用。
 
-**Support:** No graph; prediction must be recorded before any graph is shown.
+**辅助条件：** 不提供图像；必须先记录预测。
 
-### Q07 — Predict the effect of changing |a| (Graph-change prediction)
+### Q07：预测 |a| 改变后的图像（图像变化预测）
 
-**Target:** Predict width/steepness change while preserving vertex and opening.
+**考查目标：** 预测开口大小变化，同时识别顶点和开口方向是否保持不变。
 
-**Form A:** Compare y=0.5(x+2)^2-3 with y=2(x+2)^2-3. Predict which graph is narrower and whether the vertex or opening direction changes.
+**A 卷题目：** 比较 y=0.5(x+2)^2-3 与 y=2(x+2)^2-3。哪条抛物线开口更窄？顶点和开口方向是否发生变化？
 
-**Form B:** Compare y=-0.25(x-1)^2+4 with y=-1(x-1)^2+4. Predict which graph is narrower and whether the vertex or opening direction changes.
+**B 卷题目：** 比较 y=-0.25(x-1)^2+4 与 y=-(x-1)^2+4。哪条抛物线开口更窄？顶点和开口方向是否发生变化？
 
-**Expected answer:**
-- A: second graph is narrower/steeper; both open up; both have vertex (-2,-3).
-- B: second graph is narrower/steeper; both open down; both have vertex (1,4).
+**参考答案：**
+- A：第二条抛物线更窄、更陡；两者均开口向上，顶点均为 (-2,-3)。
+- B：第二条抛物线更窄、更陡；两者均开口向下，顶点均为 (1,4)。
 
-**Expected reasoning:** Increasing |a| makes the parabola narrower; keeping sign, h, and k unchanged preserves opening and vertex.
+**预期推理：** |a| 增大，抛物线开口变窄；a 的符号不变，开口方向不变；h、k 不变，顶点不变。
 
-**Common errors:** Saying larger a always changes opening; saying vertex moves; assuming larger |a| means wider.
+**常见错误：** 认为 a 变大必然改变开口方向；认为顶点发生移动；认为 |a| 越大开口越宽。
 
-**Scoring:** 2 = width, vertex, and opening all correct; 1 = width correct but misses an invariant; 0 = predicts the opposite width change or moves the vertex.
+**评分：** 2 分：宽窄、顶点和开口方向均判断正确；1 分：宽窄正确但遗漏一项不变量；0 分：宽窄判断相反或错误移动顶点。
 
-**Support:** No graph; prediction first.
+**辅助条件：** 不提供图像；先预测。
 
-### Q08 — Read vertex-form properties (Standard application)
+### Q08：读取顶点式的图像性质（标准题应用）
 
-**Target:** Apply a known form to identify extrema and axis.
+**考查目标：** 根据顶点式确定顶点、对称轴、最值和值域。
 
-**Form A:** For y=-2(x-3)^2+8, find the vertex, axis of symmetry, maximum value, and range.
+**A 卷题目：** 对于函数 y=-2(x-3)^2+8，求顶点坐标、对称轴、最大值和值域。
 
-**Form B:** For y=3(x+1)^2-4, find the vertex, axis of symmetry, minimum value, and range.
+**B 卷题目：** 对于函数 y=3(x+1)^2-4，求顶点坐标、对称轴、最小值和值域。
 
-**Expected answer:**
-- A: vertex (3,8); axis x=3; maximum 8; range y≤8.
-- B: vertex (-1,-4); axis x=-1; minimum -4; range y≥-4.
+**参考答案：**
+- A：顶点 (3,8)，对称轴 x=3，最大值为 8，值域为 y≤8。
+- B：顶点 (-1,-4)，对称轴 x=-1，最小值为 -4，值域为 y≥-4。
 
-**Expected reasoning:** Read h and k from vertex form and use sign of a to determine extremum and range.
+**预期推理：** 从顶点式读取 h、k，根据 a 的正负判断最值和值域。
 
-**Common errors:** Wrong sign for h; range inequality reversed; giving x-coordinate as maximum/minimum value.
+**常见错误：** h 的符号错误；值域不等号方向错误；把顶点横坐标当作函数最值。
 
-**Scoring:** 2 = all requested features correct; 1 = vertex and one other feature correct; 0 = core form misread.
+**评分：** 2 分：所求性质全部正确；1 分：顶点和至少一项其他性质正确；0 分：不能正确读取顶点式。
 
-**Support:** No graph or hints.
+**辅助条件：** 不提供图像和提示。
 
-### Q09 — Evaluate a quadratic function (Standard application)
+### Q09：求二次函数的函数值（标准题应用）
 
-**Target:** Substitute an input and evaluate accurately.
+**考查目标：** 将自变量代入解析式并正确计算。
 
-**Form A:** Given f(x)=(x-2)^2+1, calculate f(4) and show the substitution.
+**A 卷题目：** 已知 f(x)=(x-2)^2+1，求 f(4)，并写出代入过程。
 
-**Form B:** Given g(x)=-2(x+1)^2+6, calculate g(1) and show the substitution.
+**B 卷题目：** 已知 g(x)=-2(x+1)^2+6，求 g(1)，并写出代入过程。
 
-**Expected answer:**
-- A: f(4)=(4-2)^2+1=5.
-- B: g(1)=-2(1+1)^2+6=-2.
+**参考答案：**
+- A：f(4)=(4-2)^2+1=5。
+- B：g(1)=-2(1+1)^2+6=-2。
 
-**Expected reasoning:** Substitute the input for every x, respect parentheses and order of operations.
+**预期推理：** 将自变量代入解析式中的每一个 x，正确处理括号、乘方和运算顺序。
 
-**Common errors:** Substituting only one occurrence; dropping the square; sign or order-of-operations error.
+**常见错误：** 只替换一个 x；漏掉平方；符号或运算顺序错误。
 
-**Scoring:** 2 = correct result and substitution; 1 = correct setup with arithmetic error; 0 = incorrect substitution strategy.
+**评分：** 2 分：结果和代入过程正确；1 分：代入结构正确但计算错误；0 分：代入策略错误。
 
-**Support:** No graph or hints.
+**辅助条件：** 不提供图像和提示。
 
-### Q10 — Recover a from vertex and point (Near transfer)
+### Q10：根据顶点和经过的点确定参数 a（近迁移）
 
-**Target:** Use vertex-form structure in a changed direction: infer a parameter from conditions.
+**考查目标：** 反向使用顶点式，根据给定条件确定参数。
 
-**Form A:** A quadratic has vertex (2,-1) and passes through (4,7). Find its equation in vertex form.
+**A 卷题目：** 已知某二次函数的顶点为 (2,-1)，且图像经过点 (4,7)，求该二次函数的顶点式。
 
-**Form B:** A quadratic has vertex (-1,3) and passes through (1,-5). Find its equation in vertex form.
+**B 卷题目：** 已知某二次函数的顶点为 (-1,3)，且图像经过点 (1,-5)，求该二次函数的顶点式。
 
-**Expected answer:**
-- A: y=a(x-2)^2-1; substitute (4,7): 7=4a-1, so a=2; equation y=2(x-2)^2-1.
-- B: y=a(x+1)^2+3; substitute (1,-5): -5=4a+3, so a=-2; equation y=-2(x+1)^2+3.
+**参考答案：**
+- A：设 y=a(x-2)^2-1，代入 (4,7)，得 7=4a-1，所以 a=2，函数为 y=2(x-2)^2-1。
+- B：设 y=a(x+1)^2+3，代入 (1,-5)，得 -5=4a+3，所以 a=-2，函数为 y=-2(x+1)^2+3。
 
-**Expected reasoning:** Start from known vertex form, substitute the given point, solve for a.
+**预期推理：** 先根据顶点写出顶点式，再代入已知点求出 a。
 
-**Common errors:** Incorrect vertex signs; using point coordinates as h and k; failing to substitute both coordinates.
+**常见错误：** 顶点坐标符号错误；把已知点坐标当成 h、k；代入时遗漏某个坐标。
 
-**Scoring:** 2 = correct setup, a, and equation; 1 = correct setup but calculation error or incomplete final equation; 0 = no valid model.
+**评分：** 2 分：设式、求 a 和最终解析式均正确；1 分：设式正确但计算错误或最终表达式不完整；0 分：不能建立有效模型。
 
-**Support:** No graph or hints.
+**辅助条件：** 不提供图像和提示。
 
-### Q11 — Convert standard form to vertex form (Near transfer)
+### Q11：将一般式化为顶点式（近迁移）
 
-**Target:** Transform representation and identify vertex/extremum.
+**考查目标：** 完成代数式的表征转换，并确定顶点和最值。
 
-**Form A:** Rewrite y=x^2-6x+5 in vertex form and state the vertex and minimum value.
+**A 卷题目：** 将 y=x^2-6x+5 化为顶点式，并写出顶点坐标和最小值。
 
-**Form B:** Rewrite y=2x^2+8x+1 in vertex form and state the vertex and minimum value.
+**B 卷题目：** 将 y=2x^2+8x+1 化为顶点式，并写出顶点坐标和最小值。
 
-**Expected answer:**
-- A: y=(x-3)^2-4; vertex (3,-4); minimum -4.
-- B: y=2(x+2)^2-7; vertex (-2,-7); minimum -7.
+**参考答案：**
+- A：y=(x-3)^2-4，顶点为 (3,-4)，最小值为 -4。
+- B：y=2(x+2)^2-7，顶点为 (-2,-7)，最小值为 -7。
 
-**Expected reasoning:** Complete the square, preserving the leading coefficient.
+**预期推理：** 使用配方法，注意保留二次项系数。
 
-**Common errors:** Incorrect completing-square constant; losing the factor 2 in B; sign error in h.
+**常见错误：** 配方常数错误；B 卷中遗漏系数 2；顶点横坐标符号错误。
 
-**Scoring:** 2 = correct equivalent vertex form and vertex/minimum; 1 = correct method with arithmetic/algebra slip; 0 = no valid transformation.
+**评分：** 2 分：顶点式、顶点和最小值均正确；1 分：方法正确但有代数或计算错误；0 分：没有有效的等价变形。
 
-**Support:** No graph or hints.
+**辅助条件：** 不提供图像和提示。
 
-### Q12 — Use roots and sign intervals to solve an inequality (Near transfer)
+### Q12：利用根和区间符号求解二次不等式（近迁移）
 
-**Target:** Connect roots, sign intervals, and quadratic inequality.
+**考查目标：** 建立方程根、函数图像开口方向与不等式解集之间的联系。
 
-**Form A:** Solve (x-1)^2-4>0. Show how the critical values divide the number line.
+**A 卷题目：** 解不等式 (x-1)^2-4>0，并说明两个临界值如何将数轴分成不同区间。
 
-**Form B:** Solve -(x+2)^2+9≥0. Show the critical values and explain the interval.
+**B 卷题目：** 解不等式 -(x+2)^2+9≥0，写出临界值并解释解集所在区间。
 
-**Expected answer:**
-- A: roots x=-1,3; upward-opening parabola is positive outside roots; solution x<-1 or x>3.
-- B: roots x=-5,1; downward-opening parabola is nonnegative between and including roots; solution -5≤x≤1.
+**参考答案：**
+- A：方程根为 x=-1、3；对应二次函数开口向上，大于 0 的区间在两根之外，解集为 x<-1 或 x>3。
+- B：方程根为 x=-5、1；对应二次函数开口向下，大于等于 0 的区间在两根之间，解集为 -5≤x≤1。
 
-**Expected reasoning:** Identify zeros and opening direction, then determine the sign interval. A number-line sign analysis is acceptable; a graph is not required.
+**预期推理：** 先求零点，再结合开口方向判断函数值的正负区间。可以使用数轴符号分析，不要求绘制函数图像。
 
-**Common errors:** Choosing the interval between roots for A; choosing outside roots for B; mishandling strict vs inclusive inequality.
+**常见错误：** A 卷选择两根之间；B 卷选择两根之外；严格不等号与等号端点处理错误。
 
-**Scoring:** 2 = correct roots and interval with valid sign reasoning; 1 = roots correct but interval/endpoint reasoning incomplete; 0 = no valid interval reasoning.
+**评分：** 2 分：根和区间均正确，且符号分析合理；1 分：根正确但区间或端点解释不完整；0 分：没有有效的区间判断。
 
-**Support:** No graph, hints, or worked example.
+**辅助条件：** 不提供图像、提示或例题。
 
-### Q13 — Model a rectangle with fixed perimeter (Far transfer)
+### Q13：固定周长下的矩形面积最大问题（远迁移）
 
-**Target:** Build a quadratic model from a geometric context and interpret its maximum with a domain constraint.
+**考查目标：** 从几何情境建立二次函数模型，并结合实际定义域解释最大值。
 
-**Form A:** A rectangle has perimeter 20 units. Let one side be x. Express its area as a function of x, state the physically valid domain, and find the maximum possible area.
+**A 卷题目：** 一个矩形的周长为 20 个单位。设其中一条边长为 x，写出矩形面积关于 x 的函数关系，确定 x 的实际取值范围，并求面积的最大值。
 
-**Form B:** A rectangle has perimeter 28 units. Let one side be x. Express its area as a function of x, state the physically valid domain, and find the maximum possible area.
+**B 卷题目：** 一个矩形的周长为 28 个单位。设其中一条边长为 x，写出矩形面积关于 x 的函数关系，确定 x 的实际取值范围，并求面积的最大值。
 
-**Expected answer:**
-- A: adjacent side is 10-x; A(x)=x(10-x)=-x^2+10x=-(x-5)^2+25; domain 0<x<10 for a non-degenerate rectangle (or 0≤x≤10 only if degenerate endpoints are explicitly allowed); maximum area 25 at x=5, a 5-by-5 square.
-- B: adjacent side is 14-x; A(x)=x(14-x)=-x^2+14x=-(x-7)^2+49; domain 0<x<14 (or closed interval only if degenerate endpoints are allowed); maximum area 49 at x=7, a 7-by-7 square.
+**参考答案：**
+- A：另一条边长为 10-x，面积 A(x)=x(10-x)=-x^2+10x=-(x-5)^2+25。非退化矩形的定义域为 0<x<10，最大面积为 25，x=5 时取得，即正方形。
+- B：另一条边长为 14-x，面积 A(x)=x(14-x)=-x^2+14x=-(x-7)^2+49。非退化矩形的定义域为 0<x<14，最大面积为 49，x=7 时取得，即正方形。
 
-**Expected reasoning:** Translate perimeter into the other side, form area as a product, rewrite or interpret the quadratic maximum, and respect the physical domain.
+**预期推理：** 从周长关系求出另一条边，建立面积乘积关系，转化为二次函数并结合实际定义域解释最大值。
 
-**Common errors:** Using perimeter as one side; forgetting the factor of 2; ignoring the domain; reporting a maximum outside the physical context.
+**常见错误：** 将周长直接当作边长；遗漏周长中的 2；忽略实际定义域；给出不符合实际情境的取值。
 
-**Scoring:** 2 = correct model, domain, and maximum interpretation; 1 = correct model with incomplete domain or maximum reasoning; 0 = cannot form a valid relationship.
+**评分：** 2 分：函数模型、定义域和最大值解释均正确；1 分：模型正确但定义域或最大值解释不完整；0 分：不能建立有效关系。
 
-**Support:** No graph, hints, or worked example.
+**辅助条件：** 不提供图像、提示或例题。
 
-### Q14 — Reconstruct a quadratic from a data table (Far transfer)
+### Q14：根据数据表建立二次函数模型（远迁移）
 
-**Target:** Translate a table into a quadratic model and interpret its vertex in context.
+**考查目标：** 将数据表转换为二次函数模型，并解释顶点的实际意义。
 
-**Form A:** A moving object's height h (metres) is recorded at equally spaced times t (seconds):
+**A 卷题目：** 某物体运动过程中，记录了若干等时间间隔时刻的高度：
 
-| t | 0 | 1 | 2 |
+| 时间 t（秒） | 0 | 1 | 2 |
 |---|---:|---:|---:|
-| h | 3 | 8 | 11 |
+| 高度 h（米） | 3 | 8 | 11 |
 
-Assuming an exact quadratic model, determine h(t), its maximum height, and the time at which it occurs.
+假设这些数据来自一个精确的二次函数模型，求 h(t)，并求模型中的最大高度及对应时刻。
 
-**Form B:** A moving object's height h (metres) is recorded at equally spaced times t (seconds):
+**B 卷题目：** 某物体运动过程中，记录了若干等时间间隔时刻的高度：
 
-| t | 0 | 1 | 2 |
+| 时间 t（秒） | 0 | 1 | 2 |
 |---|---:|---:|---:|
-| h | 2 | 7 | 10 |
+| 高度 h（米） | 2 | 7 | 10 |
 
-Assuming an exact quadratic model, determine h(t), its maximum height, and the time at which it occurs.
+假设这些数据来自一个精确的二次函数模型，求 h(t)，并求模型中的最大高度及对应时刻。
 
-**Expected answer:**
-- A: second difference is -2, so a=-1; using h(0)=3 and h(1)=8 gives h(t)=-t^2+6t+3=-(t-3)^2+12; model maximum is 12 m at 3 s.
-- B: second difference is -2, so a=-1; model h(t)=-t^2+6t+2=-(t-3)^2+11; model maximum is 11 m at 3 s.
+**参考答案：**
+- A：高度数据的一阶差分为 5、3，二阶差分为 -2，因此二次项系数 a=-1。结合 h(0)=3、h(1)=8，得到 h(t)=-t^2+6t+3=-(t-3)^2+12。模型最大高度为 12 米，对应时刻为 3 秒。
+- B：二阶差分为 -2，因此 a=-1。得到 h(t)=-t^2+6t+2=-(t-3)^2+11。模型最大高度为 11 米，对应时刻为 3 秒。
 
-**Expected reasoning:** Recognize constant second differences for equally spaced quadratic data, determine coefficients, then interpret the vertex.
+**预期推理：** 识别等间隔数据的二阶差分，确定二次函数系数，再求顶点并解释其实际意义。
 
-**Common errors:** Treating first differences as constant; using the wrong second-difference relation; finding the vertex but not interpreting units.
+**常见错误：** 将一阶差分当作常数；二阶差分与二次项系数关系错误；只求出顶点但没有解释单位和情境。
 
-**Scoring:** 2 = valid quadratic model and correct contextual maximum; 1 = valid model structure with a coefficient or interpretation error; 0 = no valid model.
+**评分：** 2 分：二次函数模型和情境中的最大值均正确；1 分：模型结构基本正确，但系数或情境解释存在错误；0 分：没有建立有效模型。
 
-**Support:** No graph, hints, or worked example.
+**辅助条件：** 不提供图像、提示或例题。
 
-**Administration note:** State clearly that the three data points are assumed to come from an exact quadratic model. Do not imply that three noisy real-world observations establish a reliable physical law.
+**实施提醒：** 必须明确说明数据假设来自精确二次函数模型。不能让学生误以为三个带有测量误差的现实数据点就足以证明真实运动规律是二次函数。
 
-### Q15 — Interpret intersections of two models (Far transfer)
+### Q15：理解两个函数图像的交点（远迁移）
 
-**Target:** Connect equality of two functions to intersection points and solve in a model-comparison form.
+**考查目标：** 建立两个函数值相等与图像交点之间的联系，并求解对应方程。
 
-**Form A:** Two models are f(x)=-(x-1)^2+4 and g(x)=x+3. Find the x-values where the models give the same output. Explain what those values mean.
+**A 卷题目：** 已知两个函数 f(x)=-(x-1)^2+4 和 g(x)=x+3。求两个函数值相等时 x 的值，并解释这些值的意义。
 
-**Form B:** Two models are f(x)=-(x-2)^2+5 and g(x)=2x+1. Find the x-values where the models give the same output. Explain what those values mean.
+**B 卷题目：** 已知两个函数 f(x)=-(x-2)^2+5 和 g(x)=2x+1。求两个函数值相等时 x 的值，并解释这些值的意义。
 
-**Expected answer:**
-- A: set f(x)=g(x): -x^2+2x+3=x+3; -x^2+x=0; x=0 or x=1. These are the x-coordinates where the two models have equal output.
-- B: set f(x)=g(x): -x^2+4x+1=2x+1; -x^2+2x=0; x=0 or x=2. These are the x-coordinates where the two models have equal output.
+**参考答案：**
+- A：令 f(x)=g(x)，得 -x^2+2x+3=x+3，即 -x^2+x=0，解得 x=0 或 x=1。它们表示两个函数图像交点的横坐标。
+- B：令 f(x)=g(x)，得 -x^2+4x+1=2x+1，即 -x^2+2x=0，解得 x=0 或 x=2。它们表示两个函数图像交点的横坐标。
 
-**Expected reasoning:** Equality of outputs corresponds to intersections; solve the resulting quadratic equation and interpret x-values, not y-values.
+**预期推理：** 两个函数值相等意味着对应图像相交；建立方程并求解，最后解释 x 值代表交点横坐标，而不是函数值。
 
-**Common errors:** Equating x-coordinates incorrectly; solving only one factor; reporting intersection x-values as output values; failing to explain the meaning.
+**常见错误：** 错误理解两个函数值相等；因式分解时漏解；将交点横坐标误认为纵坐标；没有解释结果含义。
 
-**Scoring:** 2 = correct equation, roots, and interpretation; 1 = correct setup with an algebra error or correct roots without interpretation; 0 = does not connect equality to intersection.
+**评分：** 2 分：方程、根和意义解释均正确；1 分：列式正确但计算错误，或根正确但缺少解释；0 分：不能建立函数值相等与交点之间的联系。
 
-**Support:** No graph, hints, or worked example.
+**辅助条件：** 不提供图像、提示或例题。
 
-## 6. Operational definitions of near and far transfer
+## 6. 本测试集中的近迁移与远迁移定义
 
-These labels are operational definitions for this test set, not universal definitions.
+以下定义仅用于本测试集的操作化分类，不代表迁移研究领域的统一定义。
 
-- **Near transfer (Q10–Q12):** Use the same quadratic-function knowledge in a changed task format or reverse a familiar procedure, while the mathematical structure remains explicit and closely related to the learning unit.
-- **Far transfer (Q13–Q15):** Recognize or construct a quadratic relationship in a different representation or context (geometry, data table, comparison of models), rather than simply read parameters from vertex form.
+- **近迁移（Q10–Q12）：** 数学结构与刚学习的二次函数内容高度相关，但题目形式或解题方向发生变化。例如由顶点和点反求参数、由一般式转为顶点式、由函数性质解决不等式。
+- **远迁移（Q13–Q15）：** 学生需要在不同表示形式或情境中识别、建立或使用二次函数关系，例如几何面积、数据表、两个函数模型的比较，而不是直接从顶点式读取参数。
 
-Far-transfer tasks also require prerequisite skills such as perimeter modeling, interpreting a data table, or solving an equation. Record these prerequisites separately so failure is not automatically attributed to graph understanding.
+远迁移题还涉及周长建模、数据表分析或方程求解等前置能力。必须单独记录这些前置能力，不能把所有失败都归因于图形理解障碍。
 
-## 7. Form equivalence and order
+## 7. A/B 卷平行性与施测顺序
 
-- Forms A and B are intended as parallel forms by construct and broad cognitive demand.
-- They are **not empirically equated**.
-- Before using for outcome comparisons, ask a mathematics teacher/reviewer to check both forms for mathematical validity, curriculum alignment, language clarity, and relative difficulty.
-- Pilot with a small number of students and inspect completion time, ambiguous wording, item difficulty, and scoring agreement.
-- Counterbalance A→B and B→A order where sample size allows.
-- If one form is materially easier, revise before interpreting pre/post score changes.
+- A、B 卷按照考查维度和大致认知要求设计为平行题。
+- 两套题**尚未经过实证等值检验**。
+- 用于学习效果比较前，应请中国高中数学教师审核数学正确性、课程适配性、语言表达和难度。
+- 先进行小规模试测，检查完成时间、歧义、题目难度和评分一致性。
+- 样本条件允许时，平衡 A→B 与 B→A 的施测顺序。
+- 如果某套明显更容易，应先修订，不能直接用前后测分数变化解释学习效果。
 
-## 8. Recommended data record
+## 8. 数据记录建议
 
-One row per student per item:
+每名学生的每道题单独记录一行。
 
-| Field | Description |
+| 字段 | 说明 |
 |---|---|
-| participant_code | Anonymous participant identifier |
-| form | A or B |
+| participant_code | 匿名学生编号 |
+| form | A 卷或 B 卷 |
 | item_id | Q01–Q15 |
-| response_text | Student's written response or transcript |
-| score_0_2 | Rubric score |
-| answer_correct_0_1 | Final answer correctness |
-| relationship_explanation_0_1 | Explanation demonstrates target relation |
-| strategy_code | Algebra / verbal / table / sketch / other |
-| support_level | None / repeated instruction / content hint / worked example / graph |
-| error_tags | One or more observed error codes |
-| time_seconds | Time spent, if collected |
-| reviewer_notes | Ambiguity, prerequisite gap, or unusual reasoning |
+| response_text | 学生书面答案或访谈转录 |
+| score_0_2 | 0–2 分评分 |
+| answer_correct_0_1 | 最终答案是否正确 |
+| relationship_explanation_0_1 | 是否解释出目标数学关系 |
+| strategy_code | 代数 / 文字 / 列表 / 草图 / 其他 |
+| support_level | 无 / 重复说明 / 内容提示 / 例题 / 图像 |
+| error_tags | 一个或多个错误标签 |
+| time_seconds | 作答时间（如采集） |
+| reviewer_notes | 歧义、前置知识缺口或特殊推理情况 |
 
-Suggested multi-label error tags:
-- CONCEPT_ROLE_CONFUSION
-- PARAMETER_SIGN_CONFUSION
-- HORIZONTAL_VERTICAL_SHIFT_CONFUSION
-- WIDTH_MAGNITUDE_CONFUSION
-- GRAPH_CHANGE_PREDICTION_ERROR
-- REPRESENTATION_MAPPING_ERROR
-- CONDITION_EXTRACTION_ERROR
-- STRATEGY_SELECTION_ERROR
-- ALGEBRAIC_EXECUTION_ERROR
-- DOMAIN_CONTEXT_ERROR
-- TRANSFER_RECOGNITION_ERROR
-- EXPLANATION_INCOMPLETE
-- PREREQUISITE_GAP
+建议使用以下多标签错误分类：
+- CONCEPT_ROLE_CONFUSION：概念或参数作用混淆
+- PARAMETER_SIGN_CONFUSION：参数符号理解错误
+- HORIZONTAL_VERTICAL_SHIFT_CONFUSION：水平与竖直平移混淆
+- WIDTH_MAGNITUDE_CONFUSION：参数绝对值与开口大小关系错误
+- GRAPH_CHANGE_PREDICTION_ERROR：图像变化预测错误
+- REPRESENTATION_MAPPING_ERROR：数学表征转换错误
+- CONDITION_EXTRACTION_ERROR：题目条件提取错误
+- STRATEGY_SELECTION_ERROR：解题策略选择错误
+- ALGEBRAIC_EXECUTION_ERROR：代数运算错误
+- DOMAIN_CONTEXT_ERROR：实际定义域或情境解释错误
+- TRANSFER_RECOGNITION_ERROR：未能识别可迁移的数学关系
+- EXPLANATION_INCOMPLETE：解释不完整
+- PREREQUISITE_GAP：前置知识缺失
 
-## 9. Analysis guidance
+## 9. 数据分析建议
 
-For each item and student, report score distribution (0/1/2), answer correctness, explanation quality, common error tags, and support required.
+每道题和每名学生分别报告：
+- 0/1/2 分分布；
+- 最终答案正确率；
+- 数学关系解释情况；
+- 常见错误标签；
+- 所需辅助程度。
 
-For each construct, report item-level patterns and student-level profiles. Do not interpret the average of Q13–Q15 as a stable individual trait. With an exploratory sample of approximately 15 students, emphasize observed patterns, examples of reasoning, and uncertainty rather than statistical significance or population estimates.
+每个能力维度都应同时查看题目层面和学生层面的表现。不要把 Q13–Q15 三题的平均分解释为稳定的个体能力特征。对于约 15 人的探索性样本，应重点报告具体推理过程、错误模式和不确定性，不应夸大统计显著性或推断总体比例。
 
-For pre/post analysis:
-- compare matched construct-level performance, not only total score;
-- report individual change and group descriptive summaries;
-- separate improvement in graph-related explanation from improvement on graph-free transfer;
-- if using dynamic vs static groups, avoid causal claims unless assignment, sample size, and implementation support them;
-- delayed retention is a separate outcome, not a substitute for immediate transfer.
+前后测分析：
+- 比较相同能力维度的平行题表现，不只比较总分；
+- 报告个体变化和群体描述性结果；
+- 区分图像关系解释能力的改善与无图像迁移题表现的改善；
+- 如果设置动态图像组与静态图像组，只有在分组、样本量和实施条件支持时才讨论因果效果；
+- 3–7 天后的延迟测验应作为独立结果，不替代即时迁移测试。
 
-## 10. Review checklist before student use
+## 10. 面向中国学校的审核清单
 
-- [ ] Mathematics teacher has reviewed all 30 form items.
-- [ ] Forms A and B have been checked for comparable difficulty.
-- [ ] Language has been checked for age and curriculum appropriateness.
-- [ ] Scoring examples have been agreed by at least two reviewers.
-- [ ] Test administrator script and timing are fixed.
-- [ ] Participant consent and, where required, guardian permission are in place.
-- [ ] Student responses will be anonymized.
-- [ ] No answer feedback is given during assessment.
-- [ ] Graph-free transfer conditions are enforced for Q08–Q15.
+- [ ] 所有题目均使用简体中文，数学符号和公式书写规范。
+- [ ] 由熟悉中国高中课程的数学教师审核全部 30 道题。
+- [ ] 确认目标年级已经学习相关前置知识，特别是配方法、函数值域、一元二次方程和二次不等式。
+- [ ] 检查 A、B 卷的难度是否接近。
+- [ ] 检查题目语言是否符合中国高中数学课堂和教材常用表达。
+- [ ] 至少两名评分者对评分示例达成一致。
+- [ ] 固定测试指导语、时间和施测流程。
+- [ ] 按学校和所在地要求取得学生知情同意及必要的监护人同意。
+- [ ] 学生作答数据匿名化保存。
+- [ ] 测试期间不反馈答案正误。
+- [ ] Q08–Q15 严格执行无图像辅助条件。
 
-## 11. Current limitations
+## 11. 当前局限
 
-- This test set is a draft and has not been piloted.
-- Forms A and B are designed to be parallel but have not been statistically equated.
-- Far-transfer items involve additional prerequisite demands and should be interpreted with caution.
-- The assessment covers one narrow quadratic-function unit; it cannot support claims about general mathematics transfer.
-- The test set alone cannot establish that dynamic graphs caused any observed improvement.
+- 本测试集仍为研究初稿，尚未进行学生试测。
+- A、B 卷仅按题型和认知要求设计为平行题，尚未经过统计等值。
+- 远迁移题涉及额外前置知识，解释时需要谨慎。
+- 本测试集仅覆盖二次函数的有限内容，不能用于推断学生整体数学迁移能力。
+- 单凭本测试集不能证明动态图像导致了学习效果变化。
+- 中国不同地区、学校和教材版本的教学进度可能不同，正式施测前必须进行年级与课程适配审核。
