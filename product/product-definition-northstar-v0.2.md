@@ -1,6 +1,6 @@
 # Northstar Product Definition v0.2
 
-- Status: Proposed — requires owner review and discovery validation
+- Status: Approved — current product direction baseline; value proposition and learning hypotheses remain subject to validation
 - Stage: Problem discovery and bounded MVP validation
 - Working name: Northstar
 - Last updated: 2026-12-11
@@ -173,7 +173,7 @@ These hypotheses are separate. Evidence for one does not automatically validate 
 
 ## 12. Decision status and exit criteria
 
-Northstar's product framing is proposed, not validated. Do not approve full product development based on a working demo or AI-generated solutions alone.
+Northstar's product framing is approved as the current baseline. Its value proposition and learning hypotheses remain unvalidated. Do not approve full product development based on a working demo or AI-generated solutions alone.
 
 Proceed to a broader MVP only when research demonstrates:
 - a recurring, meaningful student problem in the selected context;
