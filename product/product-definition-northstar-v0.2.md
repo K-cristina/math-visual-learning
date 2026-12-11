@@ -183,3 +183,47 @@ Proceed to a broader MVP only when research demonstrates:
 - a feasible quality-control process for generated solution paths.
 
 If the evidence points to a different primary problem, revise the product framing rather than preserving the current design by inertia.
+
+
+## 13. Explanation design principles: make mathematical thinking visible
+
+A Northstar explanation is not merely a sequence of correct operations. It should help the learner understand the motivation for a step, the evidence for choosing a method, the branches that could fail, and how to test their own reasoning.
+
+### 13.1 Explain why a step is chosen
+
+For each important strategic step, explain:
+- what feature or structure in the problem was noticed;
+- what goal the step is intended to achieve;
+- why this operation or method is a reasonable choice;
+- what alternatives were considered, where useful;
+- what assumptions or domain conditions must be checked.
+
+Do not merely name a technique or show the algebraic manipulation. Make the connection between problem cues and method choice explicit.
+
+### 13.2 Expose likely error branches and counterexamples
+
+Where a misconception is plausible and instructionally relevant, show the tempting but invalid inference, identify the missing condition, and use a counterexample or sign/domain check to explain why it fails.
+
+Examples include:
+- confusing a necessary condition with a sufficient condition;
+- dividing by an expression that may be zero without checking that case;
+- overlooking how a substitution or transformation changes the domain;
+- assuming every stationary point is an extremum;
+- squaring or taking roots without preserving sign and equivalence conditions.
+
+Do not list every imaginable error. Select branches grounded in the student's observed work or common, verified misconceptions relevant to the item.
+
+### 13.3 Preserve space for learner generation
+
+Use progressive disclosure rather than automatically revealing a complete solution. At meaningful decision points, invite the learner to predict a next step, choose a method, justify an operation, or test a condition. Use the response to identify the current gap and provide targeted feedback, then return the reasoning task to the learner.
+
+The learner should have an opportunity to attempt, expose a gap, receive a targeted explanation, revise, and independently apply the idea.
+
+### 13.4 Explanation quality standard
+
+An explanation should be evaluated on at least three dimensions:
+1. **Strategic transparency:** does it explain why the method or step was selected?
+2. **Error-model correction:** does it address relevant invalid branches, missing assumptions, or counterexamples?
+3. **Learner agency:** does it create a meaningful opportunity for the student to generate and check reasoning?
+
+A polished complete solution that lacks these qualities may be mathematically correct but is not automatically a high-quality learning explanation.
