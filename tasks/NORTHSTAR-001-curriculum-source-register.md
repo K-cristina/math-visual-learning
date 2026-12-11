@@ -103,7 +103,7 @@ Do not merge an official statement and an analyst-inferred knowledge point into 
 ## Current blockers / open questions
 
 1. Complete detailed extraction of all junior-high and senior-high content requirements, including electives and academic-quality descriptors.
-2. Complete detailed extraction of all content requirements before freezing the coverage matrix.
+2. Complete detailed extraction of all content requirements and preserve exact section/page references before freezing the coverage matrix.
 3. Confirm all requirement rows against the full standard documents and preserve precise section/page references.
 4. Obtain mathematics-teacher review for ambiguous groupings, grade/course placement, and curriculum interpretation.
 5. Re-check formal replacement/amendment notices immediately before the curriculum baseline is frozen.
