@@ -128,3 +128,12 @@ DR-002 remains relevant for internal difficulty analysis and content metadata, b
 - [ ] Design progressive-disclosure prompts that ask students to predict, choose, justify, or test before revealing the next step.
 - [ ] Define targeted feedback for different responses, then give the student another opportunity to generate the reasoning.
 - [ ] Evaluate strategic transparency, error-model correction, and learner agency separately from final-answer correctness.
+
+
+### F. Learning outcomes and transfer measurement
+- [ ] Define near-term curriculum-performance outcomes separately from mathematical-thinking outcomes.
+- [ ] For each selected item, identify which reasoning actions are required (e.g. structure noticing, representation, strategy selection, condition checking, counterexample, verification).
+- [ ] Create at least one transfer task that changes surface context or representation while preserving a relevant reasoning demand.
+- [ ] Where feasible, include a transfer task from a different mathematical topic; do not claim broad transfer from a single near-transfer item.
+- [ ] Score the student's reasoning and justification separately from final-answer correctness.
+- [ ] Record whether a student can explain why a method applies and identify conditions under which it would fail.
