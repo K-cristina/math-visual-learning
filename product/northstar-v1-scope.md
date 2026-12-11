@@ -1,7 +1,7 @@
 # Northstar V1 Scope Definition
 
-- **Status**: Draft for project-owner review
-- **Version**: V1 Scope v0.1
+- **Status**: Draft — initial content boundary approved; remaining release decisions pending
+- **Version**: V1 Scope v0.2
 - **Date**: 2026-12-11
 - **Decision authority**: DR-004
 - **Product direction baseline**: Product Definition v0.2
@@ -253,9 +253,15 @@ Before implementation is treated as ready, the project must declare:
 - unsupported or out-of-scope problem handling;
 - the initial reviewed evaluation set.
 
-The existing quadratic-function examples and test-set draft are candidate validation assets. They do not, by themselves, establish that V1 is restricted to quadratic functions or that all 30 candidate items are approved for release.
+**Approved initial V1 topic boundary: quadratic functions.** The first release will focus on using quadratic-function problems to validate mathematical-structure analysis, solution-strategy explanation, and number-shape / algebra-graph connections.
 
-A bounded initial content scope is preferable to claiming broad coverage before correctness has been demonstrated.
+The existing `evaluations/quadratic-function-test-set-v0.2-zh.md` is the candidate item pool. It contains 15 item blueprints, each with an A and B variant: 30 candidate items in total, arranged as two 15-item forms. It is not one 30-question test to be presented to every learner.
+
+The test-set document explicitly remains a draft awaiting teacher review and student testing. Therefore:
+- Use all 30 candidates as the initial review and evaluation pool.
+- Do not label all 30 as release-approved or mathematically verified merely because they are present in the draft.
+- Review the correctness, curriculum prerequisites, wording, scoring guidance, and A/B parallelism before selecting the controlled-release set.
+- Preserve the distinction between quadratic-function coverage and the broader long-term Northstar ambition. This initial boundary does not establish general high-school mathematics coverage.
 
 ## 10. Non-functional requirements
 
@@ -293,13 +299,12 @@ Passing these criteria establishes readiness for a controlled V1 release review.
 
 The following items are intentionally not silently assumed:
 
-1. **Initial topic coverage:** Which bounded topic/problem families form the first release set? Quadratic functions are available as candidate material, but the owner must confirm the intended boundary.
-2. **Image input acceptance:** What minimum image quality, handwriting, layout, and equation complexity must be supported?
-3. **Review policy:** Which outputs require mandatory human review before display, and which may be generated directly with a clear unverified status?
-4. **Presentation surface:** Is the first delivery a web application, an existing prototype, or another interface? This scope does not select a technology.
-5. **Release evaluation set:** Which exact problems and solution examples constitute the initial release gate?
+1. **Image input acceptance:** What minimum image quality, handwriting, layout, and equation complexity must be supported?
+2. **Review policy:** Which outputs require mandatory human review before display, and which may be generated directly with a clear unverified status?
+3. **Presentation surface:** Is the first delivery a web application, an existing prototype, or another interface? This scope does not select a technology.
+4. **Release evaluation set:** Which reviewed items and solution examples from the 30-candidate pool constitute the initial controlled-release gate?
 
-These decisions should be resolved before implementation tasks are expanded. They do not change the approved one-way V1 direction.
+The initial topic boundary is no longer open: V1 starts with quadratic functions. The remaining decisions should be resolved before implementation tasks are expanded. They do not change the approved one-way V1 direction.
 
 ## 13. Follow-up work
 
@@ -308,7 +313,7 @@ After project-owner approval of this scope:
 1. Revise EXPL-001 and the Explanation Specification for one-way V1 teaching content.
 2. Re-scope EXPL-003 and TASK-002 so student-data analysis and learning-effect studies are archived/future research, not V1 blockers.
 3. Correct Q12 and obtain independent mathematical review.
-4. Confirm the initial supported topic and release evaluation set.
+4. Review the 30 quadratic-function candidates, then confirm the release evaluation subset and A/B form usage.
 5. Define the explanation-generation pipeline and review workflow.
 6. Only then derive implementation tasks and technical architecture.
 
