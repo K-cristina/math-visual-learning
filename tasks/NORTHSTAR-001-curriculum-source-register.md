@@ -97,13 +97,13 @@ Do not merge an official statement and an analyst-inferred knowledge point into 
 - Junior-high standard: 《义务教育数学课程标准（2022年版）》, issued under 教材〔2022〕2号. The Ministry notice states implementation from the 2022 autumn semester. The Ministry-hosted PDF and the Curriculum and Textbook Research Institute's current resource-center listing have been located.
 - Senior-high standard: 《普通高中数学课程标准（2017年版2020年修订）》, issued under 教材〔2020〕3号. The Ministry distribution notice, full mathematics PDF in the People's Education Press collection, and the Curriculum and Textbook Research Institute's current resource-center listing have been located.
 - The official resource-center catalog checked on 2026-12-11 lists the junior-high 2022 edition and the senior-high 2017/2020-revised edition.
-- The first-pass index now records junior-high content areas and selected senior-high compulsory/selective-compulsory themes with printed page ranges.
+- The first-pass index now records junior-high content areas and selected senior-high compulsory/selective-compulsory themes with printed page ranges. The junior-high quadratic-function requirement is verified at printed page 60.
 - The curriculum standards are source records; candidate knowledge modules in the extraction log are analyst interpretations, not official taxonomy or approved graph nodes.
 
 ## Current blockers / open questions
 
 1. Complete detailed extraction of all junior-high and senior-high content requirements, including electives and academic-quality descriptors.
-2. Verify the exact printed page reference for the junior-high quadratic-function requirement before freezing the coverage matrix.
+2. Complete detailed extraction of all content requirements before freezing the coverage matrix.
 3. Confirm all requirement rows against the full standard documents and preserve precise section/page references.
 4. Obtain mathematics-teacher review for ambiguous groupings, grade/course placement, and curriculum interpretation.
 5. Re-check formal replacement/amendment notices immediately before the curriculum baseline is frozen.
