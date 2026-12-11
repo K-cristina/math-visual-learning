@@ -1,7 +1,7 @@
 # DR-003 — Northstar: Mistake-First, Reasoning-Centered Product Framing
 
 - Date: 2026-12-11
-- Status: Proposed — pending owner confirmation and validation
+- Status: Accepted — approved by project owner on 2026-12-11; learning hypotheses remain subject to validation
 - Decision owner: Project owner
 - Related documents:
   - `product/product-definition-northstar-v0.2.md`
@@ -23,7 +23,7 @@ The project owner clarified the intended Northstar direction:
 
 This clarification changes the product's organizing principle. It is not a small feature addition to the previous graph-first definition.
 
-## Decision proposed
+## Decision approved
 
 Adopt a **mistake-first, reasoning-centered** product framing for Northstar:
 
