@@ -43,6 +43,7 @@ This task does not assume that the v0.4 revisions caused improvement. It separat
 - [ ] Review student response evidence for the actual reasoning behind errors, if response-level artifacts are available.
 - [ ] Distinguish observed error patterns from plausible instructional hypotheses.
 - [ ] Determine whether Q03/Q12 revisions address the observed error patterns; do not infer efficacy from cross-sectional aggregate data.
+- [x] Flag v0.4 Q12 as blocked due to mathematical correctness defects.
 
 ### WP3 — Teacher-reviewed design requirements
 
@@ -51,7 +52,15 @@ This task does not assume that the v0.4 revisions caused improvement. It separat
 - [ ] Preserve unresolved curriculum-version questions and reviewer limitations.
 - [ ] Review whether Q11's lower understanding score suggests a missing explanation requirement or a task/prerequisite issue.
 
-### WP4 — Validation design
+### WP4 — v0.4 mathematical correctness gate
+
+- [x] Recheck Q12 algebra and all numeric substitutions in v0.4.
+- [x] Identify a sign error in the factorization step and mismatched A/B-version error example.
+- [ ] Correct the Q12 explanation using one explicitly selected version at a time.
+- [ ] Independently recheck every transformation, root, interval, endpoint, and substitution.
+- [ ] Obtain a second mathematics review before v0.4 is used with students.
+
+### WP5 — Validation design
 
 - [ ] Define the next validation question and target learner behavior.
 - [ ] If testing v0.4 revisions, specify comparison design, exposure/version tracking, scoring rubric, and predeclared success criteria.
@@ -84,6 +93,7 @@ This task does not assume that the v0.4 revisions caused improvement. It separat
 - “Clear” readability rates: Q03 62.5%, Q07 60.8%, Q11 70.8%, Q12 51.7%, Q13 69.2%.
 - Probe A/C metrics conflict with the v0.4 error-rate statements under the CSV field names; see the audit report.
 - No version exposure or pre/post/control-group fields are present, so the current CSV does not establish v0.4 effectiveness.
+- v0.4 Q12 currently contains a factorization sign error, mixes A/B item variants, and includes incorrect substitution values; it is blocked pending correction and independent review.
 
 ## Exit decision
 
