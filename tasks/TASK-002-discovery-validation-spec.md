@@ -40,9 +40,9 @@
   - near transfer;
   - far transfer.
 - [x] Draft Chinese item-level target constructs, expected reasoning, common errors, scoring guidance, and graph-support conditions. Prerequisite and acceptable-method review remains pending.
-- [ ] Review mathematical validity and difficulty.
 - [x] Draft Simplified Chinese parallel Forms A and B for the China-school context; curriculum alignment and empirical equivalence review remain pending.
 - [x] Define operational near- and far-transfer criteria before administering tests.
+- [ ] Review mathematical validity and difficulty.
 
 ### C. Prototype design
 - [ ] Specify parameter ranges and safe interaction boundaries for `a`, `h`, and `k`.
@@ -58,6 +58,14 @@
 - [ ] Record prior knowledge and support use.
 - [ ] Include a delayed check after 3–7 days where feasible.
 - [ ] Plan analysis at both student and item levels.
+
+## Preliminary real-test evidence
+
+A real-test summary for **500 students** has been reported by the project owner. The six task-level pass rates and first-failure rates, plus the separately reported difficulty shares, are recorded without changing the supplied values in:
+
+- [Initial analysis of real-test results (N=500)](../research/real-test-results-initial-analysis-n500.md)
+
+This is an initial evidence record, not a completed validation report. Grade and school distribution, recruitment, task-specific denominators, missing responses, scoring procedures, and the calculation rules for the reported difficulty shares remain to be checked. Do not treat this sample as representative or infer causal effects of graph interaction from these descriptive results.
 
 ## Acceptance criteria
 
