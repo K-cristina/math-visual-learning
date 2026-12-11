@@ -36,7 +36,7 @@ Apply the Northstar explanation specification to five representative quadratic-f
 - v0.3: teacher-reviewed revision of all five examples; one high-school mathematics teacher reviewed the set, with curriculum-sequence corrections and mathematical-explanation refinements recorded.
 - v0.4: targeted Q03 and Q12 revisions based on reported student-test findings. These revisions are not yet shown to have improved outcomes.
 
-The v0.3 and v0.4 source documents were supplied by the project owner in the conversation. Their content should be preserved as project evidence when synchronized to the repository.
+The v0.3 and v0.4 source documents are synchronized to the repository: [teacher-reviewed v0.3](../evaluations/explanation-examples-v0.3-teacher-reviewed-zh.md) and [Q03/Q12 revision v0.4](../evaluations/explanation-examples-v0.4-q03-q12-revision-zh.md).
 
 ## Acceptance criteria
 
