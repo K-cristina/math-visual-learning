@@ -7,6 +7,7 @@
   - `research/learning-difficulty-model-v0.2.md`
   - `product/product-definition-v0.1.md`
   - `decisions/DR-001-initial-product-direction.md`
+  - `decisions/DR-002-difficulty-led-product-structure.md`
 - **Constraints**:
   - Do not treat exploratory samples as representative.
   - Do not treat unverified literature percentages as prevalence.
@@ -14,6 +15,9 @@
   - Do not use graph assistance during the primary transfer assessment.
   - Do not use unchecked AI-generated items as assessment material.
   - Do not build full AI tutor, adaptive learning, or broad curriculum features.
+  - Organize student diagnosis and the primary product structure around problem-solving difficulties and reasoning progression, not grade.
+  - Use grade, textbook, and prerequisite information as knowledge-content metadata.
+
 - **Expected outputs**:
   1. Student research protocol and interview guide.
   2. Student observation and multi-label difficulty coding sheet.
@@ -61,11 +65,20 @@
 
 ## Preliminary real-test evidence
 
-A real-test summary for **500 students** has been reported by the project owner. The six task-level pass rates and first-failure rates, plus the separately reported difficulty shares, are recorded without changing the supplied values in:
+A real-test summary for **500 Grade 10 (高一) students from 10 schools** has been reported by the project owner. The six task-level pass rates and first-failure rates, plus the separately reported difficulty shares, are recorded without changing the supplied values in:
 
 - [Initial analysis of real-test results (N=500)](../research/real-test-results-initial-analysis-n500.md)
 
-This is an initial evidence record, not a completed validation report. Grade and school distribution, recruitment, task-specific denominators, missing responses, scoring procedures, and the calculation rules for the reported difficulty shares remain to be checked. Do not treat this sample as representative or infer causal effects of graph interaction from these descriptive results.
+The sample is a real-test evidence source for the tested cohort, not a representative estimate for all students. School-level sample sizes, regions, recruitment, task-specific denominators, missing responses, scoring procedures, and the calculation rules for the reported difficulty shares remain to be checked. Do not infer causal effects of graph interaction from these descriptive results.
+
+## Product-structure principle
+
+Follow [DR-002 — Difficulty-Led Product Structure](../decisions/DR-002-difficulty-led-product-structure.md):
+
+- Student diagnosis and the primary product structure follow problem-solving difficulties and mathematical reasoning progression, not grade.
+- Grade, textbook, chapter, and prerequisite relationships are metadata for locating and adapting knowledge content.
+- A difficulty may appear across knowledge points from different grades; a knowledge point may involve multiple difficulties.
+- Validate the proposed reasoning progression against student work; do not assume it is a universal fixed hierarchy.
 
 ## Acceptance criteria
 
