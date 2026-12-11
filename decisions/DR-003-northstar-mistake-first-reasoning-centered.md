@@ -97,3 +97,19 @@ The learning loop is: attempt → reveal a reasoning gap → targeted explanatio
 These principles should be implemented with progressive disclosure. Do not overwhelm students with every possible error branch; prioritize errors evidenced in the student's work or highly relevant to the item.
 
 Explanation quality should be evaluated separately from mathematical correctness, including strategic transparency, correction of relevant error models, and meaningful learner agency.
+
+
+## Educational purpose and scope of transfer
+
+The project owner's core purpose is to help high-school students improve mathematics performance while developing mathematical thinking that can be reused beyond a particular problem, topic, grade, or textbook.
+
+The product has three levels of purpose:
+1. **Near-term outcome:** improve high-school mathematics learning and assessment performance.
+2. **Core educational objective:** develop transferable ways of noticing structure, representing relationships, decomposing problems, selecting strategies, reasoning logically, checking conditions, using counterexamples, and verifying conclusions.
+3. **Long-term value:** support independent problem solving in unfamiliar contexts, not only repetition of practiced question types.
+
+High-school mathematics is the initial learning and validation environment, not the boundary of the intended thinking capabilities.
+
+The capability list is a working model, not a fixed universal taxonomy. Mathematical thinking is reusable but not context-free: applying it to a new problem still depends on relevant knowledge, interpretation, and adaptation. Therefore transfer must be demonstrated across different topics, representations, and surface contexts rather than assumed.
+
+Evaluate both curriculum performance and evidence of reasoning/transfer. Do not equate a score increase on practiced items with broad mathematical-thinking development.
