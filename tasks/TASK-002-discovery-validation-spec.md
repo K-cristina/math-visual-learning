@@ -32,16 +32,16 @@
 - [ ] Define multi-label coding rules for observed difficulties.
 
 ### B. Assessment design
-- [x] Draft 12–15 quadratic-function item blueprints across (15 blueprints; Forms A and B):
+- [x] Draft 15 quadratic-function item blueprints with Simplified Chinese Form A and Form B variants:
   - concept understanding;
   - parameter–graph relationship;
   - graph-change prediction;
   - standard application;
   - near transfer;
   - far transfer.
-- [x] Draft item-level target constructs, expected reasoning, common errors, scoring guidance, and graph-support conditions. Prerequisite and acceptable-method review remains pending.
+- [x] Draft Chinese item-level target constructs, expected reasoning, common errors, scoring guidance, and graph-support conditions. Prerequisite and acceptable-method review remains pending.
 - [ ] Review mathematical validity and difficulty.
-- [x] Draft parallel Forms A and B; empirical equivalence review remains pending.
+- [x] Draft Simplified Chinese parallel Forms A and B for the China-school context; curriculum alignment and empirical equivalence review remain pending.
 - [x] Define operational near- and far-transfer criteria before administering tests.
 
 ### C. Prototype design
