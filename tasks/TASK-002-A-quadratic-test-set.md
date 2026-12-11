@@ -1,36 +1,37 @@
-# TASK-002-A — Build the Quadratic Function Test Set
+# TASK-002-A：建立二次函数诊断与迁移测试集
 
-- **Task ID**: TASK-002-A
-- **Parent**: TASK-002
-- **Status**: Draft completed; awaiting mathematics review and pilot
-- **Objective**: Produce two parallel 15-item forms to diagnose quadratic-function understanding, application, and transfer.
-- **Output**: [quadratic-function-test-set-v0.1.md](../evaluations/quadratic-function-test-set-v0.1.md)
+- **任务编号**：TASK-002-A
+- **父任务**：TASK-002
+- **状态**：中文版初稿完成，待数学教师审核与学生试测
+- **目标**：面向中国学校高中生，建立两套各 15 题的二次函数诊断与迁移平行题卷。
+- **主要交付物**：[二次函数诊断与迁移测试集 v0.2（中文版）](../evaluations/quadratic-function-test-set-v0.1.md)
 
-## Scope completed
+## 已完成范围
 
-- [x] Define six construct areas and item allocation.
-- [x] Draft 15 item blueprints across concept understanding, parameter–graph relationships, graph-change prediction, standard application, near transfer, and far transfer.
-- [x] Provide Form A and Form B variants for all 15 blueprints.
-- [x] Add expected answers, reasoning, common errors, and 0–2 scoring guidance.
-- [x] Define graph-support conditions and graph-free primary transfer assessment.
-- [x] Define multi-label error tags and item-level data fields.
-- [x] Document administration, form-order, and analysis cautions.
+- [x] 明确六类考查维度及题目分配。
+- [x] 编制 15 个题型蓝图，每个题型提供 A、B 两个中文版本。
+- [x] 为题目补充参考答案、预期推理、常见错误和 0–2 分评分规则。
+- [x] 明确允许静态图像的题目，以及必须无图像辅助的迁移题。
+- [x] 定义多标签错误分类和逐题数据记录字段。
+- [x] 编写中文施测、前后测顺序和数据分析注意事项。
+- [x] 将学生作答内容改为简体中文，术语面向中国高中数学课堂。
 
-## Not yet complete
+## 尚未完成
 
-- [ ] Independent mathematics teacher review of all 30 form items.
-- [ ] Review curriculum alignment and prerequisite assumptions for the intended student cohort.
-- [ ] Pilot timing, ambiguity, and item difficulty with students.
-- [ ] Check inter-rater agreement on scoring.
-- [ ] Revise Form A/B equivalence based on review and pilot evidence.
+- [ ] 请熟悉中国高中课程的数学教师独立审核全部 30 道题。
+- [ ] 审核目标年级、教材版本和前置知识要求。
+- [ ] 对学生进行小规模试测，检查题目用语、耗时、歧义和难度。
+- [ ] 检查评分者之间的一致性。
+- [ ] 根据审核和试测证据修订 A/B 卷。
 
-## Acceptance status
+## 验收状态
 
-The document is ready for expert review, **not yet approved for student outcome evaluation**. Mathematical expressions and answer keys have been checked during drafting, but no independent reviewer or student pilot has yet been completed.
+当前文档可用于专家审核，**尚未批准用于正式学习效果评估**。编制过程中已进行答案推导检查，但尚无独立教师审核和学生试测结果。
 
-## Constraints
+## 约束
 
-- Do not treat Forms A and B as statistically equated.
-- Do not interpret three far-transfer items as a stable individual ability measure.
-- Do not attribute prerequisite gaps automatically to graph-understanding difficulty.
-- Do not use the test set alone to claim dynamic-graph effectiveness.
+- 不得将 A、B 卷称为统计等值试卷。
+- 不得将三道远迁移题的结果解释为稳定的个体能力测量。
+- 不得自动将前置知识缺失归因为图形理解障碍。
+- 不得仅凭本测试集宣称动态图像有效。
+- 面向中国学校的正式测试材料必须使用简体中文，并经过课程适配审核。
