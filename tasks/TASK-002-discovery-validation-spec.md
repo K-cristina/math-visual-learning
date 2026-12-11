@@ -1,0 +1,77 @@
+# TASK-002 — Problem Discovery and Quadratic-Function Validation Specification
+
+- **Task ID**: TASK-002
+- **Status**: Ready for execution
+- **Objective**: Build the research instruments and a bounded prototype specification to test whether dynamic graph exploration supports independent transfer.
+- **Inputs**:
+  - `research/learning-difficulty-model-v0.2.md`
+  - `product/product-definition-v0.1.md`
+  - `decisions/DR-001-initial-product-direction.md`
+- **Constraints**:
+  - Do not treat exploratory samples as representative.
+  - Do not treat unverified literature percentages as prevalence.
+  - Do not assume difficulty categories are mutually exclusive.
+  - Do not use graph assistance during the primary transfer assessment.
+  - Do not use unchecked AI-generated items as assessment material.
+  - Do not build full AI tutor, adaptive learning, or broad curriculum features.
+- **Expected outputs**:
+  1. Student research protocol and interview guide.
+  2. Student observation and multi-label difficulty coding sheet.
+  3. Quadratic-function diagnostic and transfer test set.
+  4. Item-level answer keys, expected reasoning, common errors, and scoring rubric.
+  5. Prototype interaction specification for `a`, `h`, and `k`.
+  6. Experiment protocol, data dictionary, and analysis template.
+  7. Discovery findings and recommendation: proceed, revise, or stop.
+
+## Work breakdown
+
+### A. Research preparation
+- [ ] Define participant inclusion and recruitment approach.
+- [ ] Prepare consent / guardian permission process appropriate to participant age and location.
+- [ ] Finalize interview guide and think-aloud instructions.
+- [ ] Define multi-label coding rules for observed difficulties.
+
+### B. Assessment design
+- [ ] Draft 12–15 quadratic-function items across:
+  - concept understanding;
+  - parameter–graph relationship;
+  - graph-change prediction;
+  - standard application;
+  - near transfer;
+  - far transfer.
+- [ ] For each item, specify target construct, prerequisite knowledge, expected reasoning, acceptable methods, common errors, scoring rubric, and whether graph support is allowed.
+- [ ] Review mathematical validity and difficulty.
+- [ ] Create matched pre/post forms; do not repeat identical items for the primary outcome.
+- [ ] Define near- and far-transfer criteria before administering tests.
+
+### C. Prototype design
+- [ ] Specify parameter ranges and safe interaction boundaries for `a`, `h`, and `k`.
+- [ ] Specify graph, equation, and control synchronization.
+- [ ] Add predict-before-reveal interactions.
+- [ ] Add explanation prompts.
+- [ ] Define graph-free transfer mode.
+- [ ] Keep items manually authored and reviewed for the first experiment.
+
+### D. Experiment design
+- [ ] Prefer a comparable static-graph condition where feasible.
+- [ ] Keep content, exposure time, and assessments comparable.
+- [ ] Record prior knowledge and support use.
+- [ ] Include a delayed check after 3–7 days where feasible.
+- [ ] Plan analysis at both student and item levels.
+
+## Acceptance criteria
+
+- [ ] Research protocol can be run consistently by another researcher.
+- [ ] Every test item has an explicit construct and scoring rubric.
+- [ ] Every mathematical answer has been independently checked.
+- [ ] The primary outcome is measured without graph, hints, or feedback.
+- [ ] Data can distinguish final-answer correctness from explanation and strategy quality.
+- [ ] Results can support a proceed / revise / stop decision without overstating causal evidence.
+
+## Out of scope
+
+- Production-ready application.
+- Full AI question generation.
+- AI tutor and personalized learning path.
+- Whole-curriculum coverage.
+- Monetization, user accounts, and growth systems.
