@@ -82,3 +82,18 @@ Revisit this framing if:
 - solution-path explanations do not improve understanding or independent performance;
 - the cost and error rate of mathematical interpretation or solution verification make the workflow impractical;
 - research shows a different entry point or learning mechanism creates greater validated value.
+
+
+## Explanation design principle proposed by the project owner
+
+Northstar explanations should make the reasoning process visible, not merely display correct operations. The explanation design has three required dimensions:
+
+1. **Strategic motivation:** explain why a step is considered, which problem cue motivates it, what goal it serves, why the method is suitable, and which assumptions need checking.
+2. **Error branches and counterexamples:** expose relevant tempting but invalid inferences, missing conditions, and counterexamples. Examples include confusing necessary and sufficient conditions, dividing by a possibly zero expression, changing the domain through transformations, and assuming every stationary point is an extremum.
+3. **Learner generation and testing:** do not always reveal the full solution immediately. At meaningful decision points, ask the student to predict, choose, justify, or test a step; use their response for targeted feedback and another attempt.
+
+The learning loop is: attempt → reveal a reasoning gap → targeted explanation → revise → independent application.
+
+These principles should be implemented with progressive disclosure. Do not overwhelm students with every possible error branch; prioritize errors evidenced in the student's work or highly relevant to the item.
+
+Explanation quality should be evaluated separately from mathematical correctness, including strategic transparency, correction of relevant error models, and meaningful learner agency.
