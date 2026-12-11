@@ -7,7 +7,8 @@
 - **Related**:
   - [Northstar Explanation Specification v0.1](../specifications/explanation-specification-v0.1.md)
   - [Student test data audit v0.1](../evaluations/student-test-data-audit-v0.1-zh.md)
-  - Teacher-reviewed examples v0.3 and Q03/Q12 revision v0.4 are provided as conversation attachments and must be preserved as source evidence.
+  - [Teacher-reviewed examples v0.3](../evaluations/explanation-examples-v0.3-teacher-reviewed-zh.md)
+  - [Q03/Q12 revision v0.4](../evaluations/explanation-examples-v0.4-q03-q12-revision-zh.md)
 
 ## Objective
 
@@ -60,9 +61,11 @@ This task does not assume that the v0.4 revisions caused improvement. It separat
 
 ## Deliverables
 
-1. `evaluations/student-test-data-audit-v0.1-zh.md`
-2. `specifications/explanation-specification-v0.2.md` (after metric and evidence review)
-3. Updated EXPL-001 / EXPL-002 status records, with limitations preserved.
+1. `evaluations/explanation-examples-v0.3-teacher-reviewed-zh.md`
+2. `evaluations/explanation-examples-v0.4-q03-q12-revision-zh.md`
+3. `evaluations/student-test-data-audit-v0.1-zh.md`
+4. `specifications/explanation-specification-v0.2.md` (after metric and evidence review)
+5. Updated EXPL-001 / EXPL-002 status records, with limitations preserved.
 
 ## Acceptance criteria
 
