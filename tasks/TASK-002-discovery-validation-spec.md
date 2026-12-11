@@ -1,98 +1,120 @@
-# TASK-002 — Problem Discovery and Quadratic-Function Validation Specification
+# TASK-002 — Northstar Mistake-to-Reasoning Validation
 
 - **Task ID**: TASK-002
-- **Status**: In progress — TASK-002-A draft prepared; independent review and pilot pending
-- **Objective**: Build the research instruments and a bounded prototype specification to test whether dynamic graph exploration supports independent transfer.
-- **Inputs**:
+- **Status**: In progress — existing quadratic-function assessment draft prepared; product framing and experiment design require revision
+- **Objective**: Validate a bounded version of Northstar's mistake-first, reasoning-centered workflow using a selected family of quadratic-function problems.
+- **Product definition**: [Northstar Product Definition v0.2](../product/product-definition-northstar-v0.2.md)
+- **Decision record**: [DR-003 — Northstar Mistake-First, Reasoning-Centered Product Framing](../decisions/DR-003-northstar-mistake-first-reasoning-centered.md)
+- **Existing research inputs**:
   - `research/learning-difficulty-model-v0.2.md`
-  - `product/product-definition-v0.1.md`
+  - `research/real-test-results-initial-analysis-n500.md`
+  - `evaluations/quadratic-function-test-set-v0.2-zh.md`
   - `decisions/DR-001-initial-product-direction.md`
   - `decisions/DR-002-difficulty-led-product-structure.md`
-- **Constraints**:
-  - Do not treat exploratory samples as representative.
-  - Do not treat unverified literature percentages as prevalence.
-  - Do not assume difficulty categories are mutually exclusive.
-  - Do not use graph assistance during the primary transfer assessment.
-  - Do not use unchecked AI-generated items as assessment material.
-  - Do not build full AI tutor, adaptive learning, or broad curriculum features.
-  - Organize student diagnosis and the primary product structure around problem-solving difficulties and reasoning progression, not grade.
-  - Use grade, textbook, and prerequisite information as knowledge-content metadata.
 
-- **Expected outputs**:
-  1. Student research protocol and interview guide.
-  2. Student observation and multi-label difficulty coding sheet.
-  3. Quadratic-function diagnostic and transfer test set.
-  4. Item-level answer keys, expected reasoning, common errors, and scoring rubric.
-  5. Prototype interaction specification for `a`, `h`, and `k`.
-  6. Experiment protocol, data dictionary, and analysis template.
-  7. Discovery findings and recommendation: proceed, revise, or stop.
+## 1. Validation question
 
-## Work breakdown
+For selected quadratic-function mistakes, does an explanation that makes mathematical structure explicit, provides genuinely applicable solution path(s), compares methods where useful, and uses visual reasoning when it adds value help students understand and independently solve related problems better than a conventional single worked solution?
 
-### A. Research preparation
-- [ ] Define participant inclusion and recruitment approach.
-- [ ] Prepare consent / guardian permission process appropriate to participant age and location.
-- [ ] Finalize interview guide and think-aloud instructions.
-- [ ] Define multi-label coding rules for observed difficulties.
+This question contains separable hypotheses:
+- understanding the mathematical structure adds value;
+- comparing distinct valid methods adds value;
+- number-shape or graph-based explanation adds incremental value for selected problems;
+- an unsupported related problem can reveal whether understanding transfers.
 
-### B. Assessment design
-- [x] Draft 15 quadratic-function item blueprints with Simplified Chinese Form A and Form B variants:
-  - concept understanding;
-  - parameter–graph relationship;
-  - graph-change prediction;
-  - standard application;
-  - near transfer;
-  - far transfer.
-- [x] Draft Chinese item-level target constructs, expected reasoning, common errors, scoring guidance, and graph-support conditions. Prerequisite and acceptable-method review remains pending.
-- [x] Draft Simplified Chinese parallel Forms A and B for the China-school context; curriculum alignment and empirical equivalence review remain pending.
-- [x] Define operational near- and far-transfer criteria before administering tests.
-- [ ] Review mathematical validity and difficulty.
+Do not treat evidence for one hypothesis as proof of the others.
 
-### C. Prototype design
-- [ ] Specify parameter ranges and safe interaction boundaries for `a`, `h`, and `k`.
-- [ ] Specify graph, equation, and control synchronization.
-- [ ] Add predict-before-reveal interactions.
-- [ ] Add explanation prompts.
-- [ ] Define graph-free transfer mode.
-- [ ] Keep items manually authored and reviewed for the first experiment.
+## 2. Scope and constraints
 
-### D. Experiment design
-- [ ] Prefer a comparable static-graph condition where feasible.
-- [ ] Keep content, exposure time, and assessments comparable.
-- [ ] Record prior knowledge and support use.
-- [ ] Include a delayed check after 3–7 days where feasible.
-- [ ] Plan analysis at both student and item levels.
+### Include
+- A bounded set of quadratic-function problems.
+- Student-submitted problem statement as the required input.
+- Student answer and working as optional but strongly preferred diagnostic evidence.
+- Manually authored and independently reviewed solution paths.
+- Explicit mathematical justifications and applicability conditions.
+- Visual or dynamic representation only where it clarifies a relationship.
+- A short understanding check and an independently completed related problem.
+- Formative student observation and, where feasible, a comparison with one conventional worked solution.
 
-## Preliminary real-test evidence
+### Exclude
+- Full high-school curriculum.
+- General-purpose AI tutor or adaptive learning paths.
+- Unrestricted automatic question or solution generation without verification.
+- Accounts, subscription, gamification, social features, and growth systems.
+- Persistent student ability labels or claims of reliable personalized diagnosis from problem-only input.
+- Mandatory visualization for every problem.
 
-A real-test summary for **500 Grade 10 (高一) students from 10 schools** has been reported by the project owner. The six task-level pass rates and first-failure rates, plus the separately reported difficulty shares, are recorded without changing the supplied values in:
+## 3. Existing assets
 
-- [Initial analysis of real-test results (N=500)](../research/real-test-results-initial-analysis-n500.md)
+- [Quadratic-function test set v0.2 (Chinese)](../evaluations/quadratic-function-test-set-v0.2-zh.md): 30 candidate items across 15 blueprints and Forms A/B. Mathematical validity, curriculum alignment, parallel-form equivalence, and acceptable solution paths still require review.
+- [Real-test initial analysis (N=500)](../research/real-test-results-initial-analysis-n500.md): descriptive evidence from 500 Grade 10 students across 10 schools. It is not a representative estimate and does not establish intervention effects.
 
-The sample is a real-test evidence source for the tested cohort, not a representative estimate for all students. School-level sample sizes, regions, recruitment, task-specific denominators, missing responses, scoring procedures, and the calculation rules for the reported difficulty shares remain to be checked. Do not infer causal effects of graph interaction from these descriptive results.
+## 4. Revised work breakdown
 
-## Product-structure principle
+### A. Problem and input research
+- [ ] Observe how students select a mistake or unsolved problem to submit.
+- [ ] Record the submitted problem, final answer, working, and self-reported confusion separately.
+- [ ] Test whether problem-only input is sufficient for the intended experience and where follow-up clarification is needed.
+- [ ] Distinguish observed errors from inferred explanations.
 
-Follow [DR-002 — Difficulty-Led Product Structure](../decisions/DR-002-difficulty-led-product-structure.md):
+### B. Mathematical structure and solution-path design
+- [ ] Select a small subset of quadratic items suitable for more than one meaningful method.
+- [ ] For each item, document givens, goal, constraints, mathematical objects, and key relationships.
+- [ ] Author one conventional worked solution as a baseline.
+- [ ] Author additional solution paths only where they are genuinely distinct and applicable.
+- [ ] Record justification, conditions, essential steps, limitations, and likely errors for each path.
+- [ ] Obtain independent teacher/mathematician review of every path.
+- [ ] Identify which items genuinely benefit from a graph or dynamic representation and explain why.
 
-- Student diagnosis and the primary product structure follow problem-solving difficulties and mathematical reasoning progression, not grade.
-- Grade, textbook, chapter, and prerequisite relationships are metadata for locating and adapting knowledge content.
-- A difficulty may appear across knowledge points from different grades; a knowledge point may involve multiple difficulties.
-- Validate the proposed reasoning progression against student work; do not assume it is a universal fixed hierarchy.
+### C. Student experience prototype
+- [ ] Specify problem submission and image/text clarification.
+- [ ] Show the system's interpreted problem structure for correction when needed.
+- [ ] Present solution paths in a consistent, inspectable format.
+- [ ] Explain method selection and comparison without overwhelming the student.
+- [ ] Add a focused prediction, explanation, or missing-step check.
+- [ ] Add a related problem completed without worked solution or visual support.
 
-## Acceptance criteria
+### D. Evaluation design
+- [ ] Define item-level outcomes for interpretation, reasoning, explanation, and final-answer correctness.
+- [ ] Define independent performance on a related problem as the primary learning signal.
+- [ ] Where feasible, compare a conventional single worked solution with the structured reasoning experience.
+- [ ] Isolate the incremental contribution of visual reasoning where the sample and design permit.
+- [ ] Record prior knowledge, time, hints, and support use.
+- [ ] Include delayed retention after 3–7 days where feasible.
+- [ ] Analyze student- and item-level patterns; avoid causal claims from an underpowered exploratory pilot.
+
+## 5. Preliminary real-test evidence
+
+A real-test summary for **500 Grade 10 (高一) students from 10 schools** is recorded in [Initial analysis of real-test results (N=500)](../research/real-test-results-initial-analysis-n500.md).
+
+The sample describes the tested cohort only. School-level sample sizes, regions, recruitment, task-specific denominators, missing responses, scoring procedures, and coding rules for difficulty shares remain to be checked. These descriptive results motivate further investigation but do not prove that multi-path explanations or graph interaction will improve learning.
+
+## 6. Acceptance criteria
 
 - [ ] Research protocol can be run consistently by another researcher.
-- [ ] Every test item has an explicit construct and scoring rubric.
-- [ ] Every mathematical answer has been independently checked.
-- [ ] The primary outcome is measured without graph, hints, or feedback.
-- [ ] Data can distinguish final-answer correctness from explanation and strategy quality.
-- [ ] Results can support a proceed / revise / stop decision without overstating causal evidence.
+- [ ] Every selected item has an explicit construct, answer key, and scoring rubric.
+- [ ] Every solution path is independently checked for mathematical correctness and applicability.
+- [ ] The product distinguishes problem analysis from student-specific error diagnosis.
+- [ ] The student can inspect and correct the interpreted problem where needed.
+- [ ] The primary learning outcome is completed without a worked solution, hints, or visual assistance.
+- [ ] Results distinguish final-answer correctness from reasoning and explanation quality.
+- [ ] The evaluation can inform a proceed / revise / stop decision without overstating evidence.
 
-## Out of scope
+## 7. Product-structure principles
+
+Follow [DR-003](../decisions/DR-003-northstar-mistake-first-reasoning-centered.md):
+- The student-facing workflow starts from a submitted problem and proceeds through mathematical structure, solution paths, explanation, and independent verification.
+- Difficulty and error categories are internal diagnostic evidence, not the primary student navigation.
+- Grade, textbook, chapter, and prerequisites are content metadata.
+- Visual reasoning is selected when appropriate, not forced onto every problem.
+- Multiple solution paths are generated only when distinct, valid, and useful.
+
+DR-002 remains relevant for internal difficulty analysis and content metadata, but its difficulty-led student-facing navigation proposal is superseded by DR-003.
+
+## 8. Out of scope
 
 - Production-ready application.
-- Full AI question generation.
-- AI tutor and personalized learning path.
+- Full AI solution generation without review or verification.
+- General-purpose AI tutor and personalized learning path.
 - Whole-curriculum coverage.
-- Monetization, user accounts, and growth systems.
+- Monetization, accounts, and growth systems.
