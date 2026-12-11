@@ -118,3 +118,13 @@ DR-002 remains relevant for internal difficulty analysis and content metadata, b
 - General-purpose AI tutor and personalized learning path.
 - Whole-curriculum coverage.
 - Monetization, accounts, and growth systems.
+
+
+### E. Explanation design and interaction
+- [ ] For each selected item, identify the strategic decision points where students need to understand why a step is chosen.
+- [ ] Write the problem cue, intended goal, method-selection rationale, and assumptions for each key step.
+- [ ] Identify a small number of likely invalid reasoning branches and construct counterexamples or condition checks.
+- [ ] Distinguish errors observed in student work from common but unobserved misconceptions.
+- [ ] Design progressive-disclosure prompts that ask students to predict, choose, justify, or test before revealing the next step.
+- [ ] Define targeted feedback for different responses, then give the student another opportunity to generate the reasoning.
+- [ ] Evaluate strategic transparency, error-model correction, and learner agency separately from final-answer correctness.
