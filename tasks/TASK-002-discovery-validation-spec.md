@@ -1,7 +1,7 @@
 # TASK-002 — Problem Discovery and Quadratic-Function Validation Specification
 
 - **Task ID**: TASK-002
-- **Status**: Ready for execution
+- **Status**: In progress — TASK-002-A draft prepared; independent review and pilot pending
 - **Objective**: Build the research instruments and a bounded prototype specification to test whether dynamic graph exploration supports independent transfer.
 - **Inputs**:
   - `research/learning-difficulty-model-v0.2.md`
@@ -32,17 +32,17 @@
 - [ ] Define multi-label coding rules for observed difficulties.
 
 ### B. Assessment design
-- [ ] Draft 12–15 quadratic-function items across:
+- [x] Draft 12–15 quadratic-function item blueprints across (15 blueprints; Forms A and B):
   - concept understanding;
   - parameter–graph relationship;
   - graph-change prediction;
   - standard application;
   - near transfer;
   - far transfer.
-- [ ] For each item, specify target construct, prerequisite knowledge, expected reasoning, acceptable methods, common errors, scoring rubric, and whether graph support is allowed.
+- [x] Draft item-level target constructs, expected reasoning, common errors, scoring guidance, and graph-support conditions. Prerequisite and acceptable-method review remains pending.
 - [ ] Review mathematical validity and difficulty.
-- [ ] Create matched pre/post forms; do not repeat identical items for the primary outcome.
-- [ ] Define near- and far-transfer criteria before administering tests.
+- [x] Draft parallel Forms A and B; empirical equivalence review remains pending.
+- [x] Define operational near- and far-transfer criteria before administering tests.
 
 ### C. Prototype design
 - [ ] Specify parameter ranges and safe interaction boundaries for `a`, `h`, and `k`.
