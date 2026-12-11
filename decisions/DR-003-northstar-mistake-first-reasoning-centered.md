@@ -1,0 +1,84 @@
+# DR-003 — Northstar: Mistake-First, Reasoning-Centered Product Framing
+
+- Date: 2026-12-11
+- Status: Proposed — pending owner confirmation and validation
+- Decision owner: Project owner
+- Related documents:
+  - `product/product-definition-northstar-v0.2.md`
+  - `product/product-definition-v0.1.md` (historical graph-exploration framing)
+  - `decisions/DR-001-initial-product-direction.md`
+  - `decisions/DR-002-difficulty-led-product-structure.md`
+  - `tasks/TASK-002-discovery-validation-spec.md`
+
+## Context
+
+The earlier product framing drifted toward a dynamic quadratic-function graph exploration tool. A separate decision also placed problem-solving difficulty categories near the center of the student-facing product structure.
+
+The project owner clarified the intended Northstar direction:
+
+- The student's mistake or unsolved problem is the product entry point.
+- The system should use mathematical reasoning to provide a solution, potentially with multiple valid approaches.
+- Number-shape connections are important, but should be selected when appropriate rather than forced onto every problem.
+- The product should help the student understand the reasoning, not merely display a final answer.
+
+This clarification changes the product's organizing principle. It is not a small feature addition to the previous graph-first definition.
+
+## Decision proposed
+
+Adopt a **mistake-first, reasoning-centered** product framing for Northstar:
+
+1. The primary student workflow starts with a submitted math problem.
+2. The system interprets the mathematical structure before constructing solution paths.
+3. It provides one or more valid and applicable approaches, selected according to the problem's structure.
+4. It explains the mathematical basis and conditions of each approach and compares methods when comparison adds value.
+5. Visual and dynamic representations are used when they clarify mathematical relationships; they are not mandatory for every problem.
+6. The experience includes a way to test whether the student understands the reasoning and can apply it independently.
+7. Student difficulty and error categories remain internal diagnostic models, not the primary student navigation or product identity.
+8. Grade, textbook, curriculum, and prerequisite relationships remain knowledge-content metadata.
+
+## Input and diagnostic boundary
+
+- Required: the problem statement.
+- Optional and strongly valuable: student's answer, working, and self-reported point of confusion.
+- Problem-only input supports problem analysis and solution generation, but does not support a reliable claim about why an individual student made an error.
+- Student-specific error analysis must be grounded in observable work and expressed with uncertainty where evidence is incomplete.
+
+## Multi-path solution principle
+
+"Multiple solutions" means multiple genuinely distinct, mathematically valid and applicable reasoning paths where they exist. It does not mean generating a fixed number of answers for every problem.
+
+Each path should expose:
+- why the method is appropriate;
+- mathematical justification and required conditions;
+- essential reasoning steps;
+- limitations or likely failure points;
+- what the method makes easier to understand.
+
+Correctness and applicability take priority over path count.
+
+## Relationship to DR-002
+
+DR-002 remains useful as an internal diagnostic and content-model principle:
+- reasoning difficulties can occur across knowledge points and grades;
+- grade and curriculum details are metadata;
+- observed difficulty should be grounded in student work.
+
+However, its proposal to organize the primary student-facing product structure around difficulty categories is superseded by this proposed mistake-first workflow. Difficulty categories should support analysis behind the workflow rather than replace it.
+
+## Relationship to DR-001
+
+DR-001 remains a historical record of the initial graph-exploration hypothesis and the choice of quadratic functions as an initial experimental topic. It should not be interpreted as proof that Northstar is fundamentally a graph-first product.
+
+## Validation implication
+
+The first validation should not ask only whether dynamic graph interaction works. It should examine whether a structured explanation of a mistake — mathematical structure, valid solution path(s), method comparison, and relevant visualization — helps students understand and independently solve a related problem better than a conventional single worked solution.
+
+The initial quadratic-function scope can be retained as a bounded validation unit. It is not a permanent product boundary.
+
+## Revisit conditions
+
+Revisit this framing if:
+- students do not naturally bring mistakes or unsolved problems as a useful entry point;
+- solution-path explanations do not improve understanding or independent performance;
+- the cost and error rate of mathematical interpretation or solution verification make the workflow impractical;
+- research shows a different entry point or learning mechanism creates greater validated value.
