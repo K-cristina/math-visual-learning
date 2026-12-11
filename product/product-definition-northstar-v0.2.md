@@ -227,3 +227,36 @@ An explanation should be evaluated on at least three dimensions:
 3. **Learner agency:** does it create a meaningful opportunity for the student to generate and check reasoning?
 
 A polished complete solution that lacks these qualities may be mathematically correct but is not automatically a high-quality learning explanation.
+
+
+## 14. Educational purpose: achievement through transferable mathematical thinking
+
+Northstar's educational purpose has three levels:
+
+1. **Near-term outcome — improve high-school mathematics performance.** Help students understand curriculum concepts, reduce recurring errors, choose appropriate methods, and solve assessment problems more reliably.
+2. **Core educational objective — develop transferable mathematical thinking.** Train ways of noticing, representing, analyzing, reasoning about, and checking problems that can be reused across different mathematical topics and unfamiliar tasks.
+3. **Long-term value — independent problem solving.** Help learners approach problems they have not seen before, including problems outside the specific topic or item format used during practice.
+
+High-school mathematics is the initial training environment and a concrete way to measure progress. It is not the boundary of the thinking capabilities Northstar aims to develop.
+
+### Transferable thinking capabilities (working model)
+
+These are candidate capabilities to observe and validate, not a claim that all mathematical thinking can be reduced to a fixed universal taxonomy:
+- **Structure noticing:** identify important information, constraints, patterns, and relationships.
+- **Representation and translation:** move between words, symbols, diagrams, graphs, tables, and concrete models.
+- **Decomposition and abstraction:** separate a complex problem into useful parts and identify what is essential versus incidental.
+- **Strategy generation and selection:** propose possible approaches and choose one based on the problem's structure and goal.
+- **Logical reasoning:** make valid inferences, justify transformations, and distinguish assumptions from conclusions.
+- **Condition and boundary checking:** track domains, equality conditions, exceptional cases, and the limits of a method.
+- **Error analysis and counterexample use:** test claims, identify invalid branches, and revise a hypothesis when it fails.
+- **Verification and generalization:** check results through alternative reasoning or special cases, then identify what can be reused in a new context.
+
+These capabilities are not tied one-to-one to a school grade or a single knowledge point. Their expression depends on mathematical content and prior knowledge. Transfer therefore needs to be tested across different topics, representations, and surface contexts rather than assumed from success on a similar exercise.
+
+### Outcome measurement
+
+Measure both:
+- **Curriculum performance:** correctness, completion, error reduction, and performance on curriculum-aligned problems.
+- **Thinking and transfer:** quality of strategy choice and justification, handling of conditions and counterexamples, explanation of why a step is valid, and independent performance on structurally related but unfamiliar problems.
+
+Do not treat a single test score or one successful transfer item as proof of a general-purpose thinking ability. Use repeated evidence across items and contexts.
