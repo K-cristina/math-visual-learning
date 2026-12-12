@@ -203,7 +203,7 @@ These are evidence-backed candidate mappings, not approved prerequisite edges. N
 ## E. Source and page verification
 
 Primary PDFs:
-- Junior high: https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582346895190.pdf
+- Junior high: https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220510531636118932.pdf
 - Senior high: https://www.ictr.edu.cn/Uploads/File/2025/02/07/3.%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%EF%BC%882017%E5%B9%B4%E7%89%882020%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.20250207213419.pdf
 
 Important page anchors:
