@@ -1,0 +1,23 @@
+{
+  "name": "mobile-success-roots",
+  "text": "求函数 y=x²-4x+3 与 x 轴的交点。",
+  "viewport": "390x844",
+  "loading": null,
+  "original": "求函数 y=x²-4x+3 与 x 轴的交点。",
+  "targets": [
+    "识别目标：零点"
+  ],
+  "answers": [
+    {
+      "label": "零点",
+      "answer": "有两个实数零点 x = 1 和 x = 3，与 x 轴交于 (1, 0)、(3, 0)。"
+    }
+  ],
+  "notice": null,
+  "noticeClass": null,
+  "issue": null,
+  "graphPoints": 1417,
+  "bodyScrollWidth": 390,
+  "requestAnswerVisible": true,
+  "screenshot": "E:\\Github\\math-visual-learning\\reports\\qa/mobile-success-roots.png"
+}

@@ -1,6 +1,13 @@
 import type { Analysis, GraphGeometry } from "./quadratic.js";
 
 export type StageStatus = "success" | "needs_clarification" | "unsupported" | "failed";
+export type QuadraticTarget = "vertex" | "axis" | "extremum" | "range" | "roots" | "opening";
+export interface TargetAnswer {
+  target: QuadraticTarget;
+  label: string;
+  answer: string;
+  reasoning: string;
+}
 export interface ProblemSubmission {
   submission_id: string;
   input_kind: "text";
@@ -33,6 +40,10 @@ export interface QuadraticReasoningData {
   original_problem: string;
   normalized_expression: string;
   target: string;
+  targets: QuadraticTarget[];
+  primary_target: QuadraticTarget | "overview";
+  target_labels: string[];
+  answers: TargetAnswer[];
   interpretation: {
     givens: string[];
     requested: string;

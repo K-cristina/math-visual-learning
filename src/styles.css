@@ -21,6 +21,21 @@ header span{margin-left:auto;color:#778397;font-size:12px}
 .error{color:#b42318}
 .notice{margin-top:22px;border-color:#ead9bd;background:#fffdf8}
 .notice h2{margin-top:0}
+.notice-clarification{border-left:5px solid #d99b20;background:#fffdf6}
+.notice-unsupported{border-left:5px solid #d92d20;background:#fff8f7}
+.notice-failed{border-left:5px solid #667085;background:#f8fafc}
+.status-tag{display:inline-block;font-weight:bold;letter-spacing:1px;color:#8a5a16;background:#fff4dd;border-radius:20px;padding:5px 10px;margin-bottom:12px}
+.notice-unsupported .status-tag{color:#b42318;background:#fee4e2}
+.notice-failed .status-tag{color:#475467;background:#eaecf0}
+.original-problem{margin-bottom:18px}
+.original-problem p{margin:8px 0 12px;font-size:16px;color:#344054}
+.target-chips{display:flex;flex-wrap:wrap;gap:8px}
+.target-chip{font-size:12px;font-weight:bold;color:#315fce;background:#eef3ff;border-radius:20px;padding:7px 11px}
+.answer-panel{border-color:#b8ccf5;background:#f8fbff;margin-bottom:20px}
+.answer-item{padding:14px 0;border-bottom:1px solid #e7ebf0}
+.answer-item:last-child{border-bottom:0}
+.answer-item>b{color:#315fce}
+.answer-text{font-size:18px;font-weight:bold;color:#202939;margin:6px 0}
 .result-heading{display:flex;justify-content:space-between;align-items:center;gap:18px;margin:28px 0 14px}
 .result-heading small{color:#315fce;font-weight:bold}
 .result-heading h2{font-size:25px;margin:8px 0}
