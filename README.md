@@ -4,9 +4,9 @@ Northstar is an AI-assisted mathematical reasoning and explanation tool for high
 
 ## Current project stage
 
-**Stage 2 — Curriculum & Knowledge Architecture**
+**Stage 3 — Interactive MVP prototype and validation**
 
-The project is defining a national-curriculum-aligned, textbook-independent mathematical knowledge model. The long-term coverage decision does not mean that all topics are approved for the first release.
+The project is building and validating the first interactive quadratic-function reasoning experience. The long-term curriculum and knowledge architecture remains a supporting foundation, not a prerequisite for testing the core user experience.
 
 ## Current approved decisions
 
@@ -37,13 +37,8 @@ math-visual-learning/
 
 ## Active work
 
-- `NORTHSTAR-001`: Verify official curriculum sources and create a traceable requirements extraction index.
-- `NORTHSTAR-002`: Build the junior-high/senior-high curriculum coverage matrix.
-- `NORTHSTAR-003`: Define the canonical knowledge graph schema.
-- `NORTHSTAR-004`: Define prerequisite and cross-topic relationship semantics.
-- `NORTHSTAR-005`: Validate the schema using representative mathematical domains.
-- `NORTHSTAR-006`: Specify mathematical capability and engine boundaries.
-- `NORTHSTAR-007`: Produce a separately approved MVP scope and release gate.
+- `NORTHSTAR-MVP-001`: Build and validate the first interactive quadratic-function reasoning prototype.
+- Curriculum and knowledge-architecture work continues as supporting foundation and must not block the first user-facing validation.
 
 ## Working principles
 
@@ -53,3 +48,20 @@ math-visual-learning/
 - Keep curriculum requirements, mathematical knowledge, textbook sequence, and release scope distinct.
 - Do not claim a task or test is complete without evidence.
 - Do not expand V1 beyond its approved boundary without a separate decision.
+
+
+## Northstar MVP-001 prototype
+
+The first interactive quadratic-function prototype is being developed on the `northstar-mvp-001/interactive-quadratic-prototype` branch. It now includes a local text-reasoning API behind a provider-neutral interface.
+
+Local commands:
+
+```bash
+npm install
+npm run dev:server  # terminal 1
+npm run dev         # terminal 2
+npm test
+npm run build
+```
+
+The current text slice accepts a Chinese problem containing one explicit `y = ...` or `f(x) = ...` quadratic function. The server returns a typed interpretation, structure, strategy, reasoning steps, deterministic calculations, and graph geometry. It does not yet support word-problem modeling, image input, inequalities, multiple functions, or a model-backed provider.

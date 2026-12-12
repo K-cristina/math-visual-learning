@@ -8,7 +8,7 @@ Goal:
 Build an AI-assisted mathematical reasoning and explanation tool for high-school learners, grounded in a long-term curriculum knowledge model spanning junior-high and senior-high mathematics.
 
 Current Stage:
-Stage 2 — Curriculum & Knowledge Architecture.
+Stage 3 — Interactive MVP prototype and validation.
 
 Approved product decisions:
 - DR-003: Mistake-first, reasoning-centered product direction.
@@ -31,6 +31,8 @@ The current V1 scope document sets quadratic functions as the initial V1 topic b
 - Do not force visualizations or multiple solution paths.
 - Never claim a test, review, or task passed without evidence.
 - Report incomplete work honestly.
+- Prefer the smallest end-to-end user-facing slice that shortens the distance from product problem to validated user value.
+- Treat `product-support/` workstreams as parallel support; do not block the MVP on full curriculum or knowledge-graph completion unless a specific feature requires it.\n- Prefer the smallest end-to-end user-facing slice that shortens the distance from product problem to validated user value.\n- Treat `product-support/` workstreams as parallel support; do not block the MVP on full curriculum or knowledge-graph completion unless a specific feature requires it.
 
 ## 3. Task Contract
 
