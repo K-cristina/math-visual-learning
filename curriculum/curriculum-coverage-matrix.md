@@ -1,11 +1,11 @@
 # Northstar Curriculum Coverage Matrix
 
-- Version: 0.1-draft
+- Version: 0.2-draft
 - Date: 2026-12-12
 - Status: Draft — AI-compiled from NORTHSTAR-001 v0.4; not yet mathematics-teacher reviewed
 - Task: NORTHSTAR-002
-- Decision baseline: DR-005
-- V1 boundary: DR-004 and `product/northstar-v1-scope.md` v0.2
+- Decision baseline: DR-006 (supersedes DR-004 V1 topic boundary)
+- V1 boundary: DR-006 and current `product/northstar-v1-scope.md`
 - Source register: [Curriculum Source Register](./sources/curriculum-source-register.md)
 - Requirement inventory: [Requirements Extraction Log](./requirements-extraction-log.md)
 
@@ -139,7 +139,7 @@ The following links are **continuity hypotheses**, not approved prerequisite edg
 4. Senior-high grade-level placement is not assigned. The matrix preserves course type and choice status instead.
 5. Elective A–E topic families are not exhaustively atomized and require separate school/provider/textbook mappings.
 6. Academic-quality and implementation requirements are included as curriculum/outcome/mapping layers, not mathematical knowledge modules.
-7. D-07 remains open: overlapping senior-high printed-page ranges have not been audited page-by-page against the complete PDFs. The affected selective-compulsory ranges are SH-SC-03/04 and SH-SC-06/07; these must not be treated as page-verified at bullet-level granularity.
+7. D-07 status is inconsistent across source artifacts: extraction log v0.4 reports completion with three range corrections, while the source register and this draft still report open. The senior-high PDF was independently opened for this task; course structure and compulsory topic sections were checked. Do not treat D-07 closure as fully reconciled until the source register, extraction log, affected requirement rows, and page-level evidence are aligned.
 8. The V1 quadratic-function boundary is a release boundary, not a claim that every junior-high and senior-high quadratic-function requirement is already implemented or approved for learner use. The V1 scope document and its test/review gates remain authoritative.
 
 ## 7. Review requirements before freezing
@@ -151,6 +151,20 @@ The following links are **continuity hypotheses**, not approved prerequisite edg
 - [ ] Cross-stage continuity hypotheses are confirmed, revised, or rejected without silently converting them to graph edges.
 - [ ] V1 topic mapping is checked against the current V1 scope and test-set acceptance criteria.
 - [ ] Candidate modules remain provisional until NORTHSTAR-003/NORTHSTAR-004 schema and relation reviews.
+
+## 8. DR-006 scope amendment (2026-12-12)
+
+DR-006 expands the approved V1 target from quadratic-functions-only to Grade 10 students, with intended curriculum scope from junior-high prerequisite mathematics through Grade 10 mathematics. The prior V1 quadratic-only boundary in this draft is superseded. Quadratic functions remain the first technical validation module, not the sole V1 topic.
+
+**Important placement limitation:** neither standard assigns every listed requirement to an individual grade. The junior-high standard groups grades 7–9 as a stage. The senior-high standard defines compulsory, selective-compulsory, and elective course types; the compulsory course is a common senior-high foundation (8 credits / 144 suggested hours), not explicitly Grade 10-only. Actual Grade 10 teaching placement remains unknown until a separate textbook/school curriculum mapping source is selected and reviewed.
+
+V1 delivery overlay:
+- Junior-high rows are prerequisite candidates, not automatically independent product modules.
+- Senior-high compulsory rows are long-term candidate coverage; only individually selected modules may enter the V1 supported set after problem-type and capability validation.
+- Selective-compulsory and elective A–E rows are outside default V1 coverage unless separately approved.
+- A curriculum row never proves implementation, mathematical verification, teacher review, or release readiness.
+
+The first non-quadratic vertical slice recommended by Foundation-001-A is **function concept and representation**: domain of simple functions; dependency/mapping interpretation; table, graph, and analytic representations; translation between representations. It is a compulsory-course topic family with junior-high continuity (JH-NA-06), but its Grade 10 placement remains unconfirmed. See `product-support/foundation/foundation-001-capability-gap-matrix-v0.1.md`.
 
 ## References
 
