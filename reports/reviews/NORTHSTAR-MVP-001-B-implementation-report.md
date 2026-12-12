@@ -66,7 +66,8 @@
 - `npm test`: **52 passed** across 4 files (`src/quadratic.test.ts` 19, `server/reasoner.test.ts` 22, `server/intake.test.ts` 7, `server/app.test.ts` 4). No failures.
 - `npm run build`: passed (`tsc -b`, server TypeScript compile, Vite production build).
 - Local environment note: the shell's working directory had a lowercase drive letter (`e:\...`), which makes Vitest 5 fail during collection on Windows. Running the same command from `E:\...` passes. CI runs on Linux and is unaffected. Local dependencies were installed from a reachable npm mirror because the default registry was blocked by the environment proxy; no dependency versions were changed.
-- CI run: _pending — to be filled after the first PR push._
+- CI: PR #12 check `validate` passed in 16s. Run: https://github.com/K-cristina/math-visual-learning/actions/runs/48940746884 (pull_request event, head `756cd86`, 2026-12-12).
+- PR: https://github.com/K-cristina/math-visual-learning/pull/12 (open, not merged; Issue #10 remains open).
 
 ## 6. Desktop and mobile QA evidence
 
