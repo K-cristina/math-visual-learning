@@ -50,7 +50,7 @@ export class DeterministicQuadraticProvider implements ReasoningProvider {
         issue("LOCALE_NOT_SUPPORTED", "当前原型暂时只支持简体中文题目。", "error"),
       ]);
     }
-    if (/不等式|方程组|两个函数|交点|导数|三角函数|立体几何/.test(text)) {
+    if (/不等式|方程组|两个函数|导数|三角函数|立体几何/.test(text)) {
       return result("unsupported", submissionId, null, [
         issue("PROBLEM_TYPE_NOT_SUPPORTED", "当前原型只处理单个二次函数的顶点、对称轴、开口、最值、值域和零点等性质，不处理不等式、方程组或多函数交点。", "error"),
       ]);
