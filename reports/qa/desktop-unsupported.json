@@ -1,0 +1,16 @@
+{
+  "name": "desktop-unsupported",
+  "text": "解 x²-4x+3<0。",
+  "viewport": "1280x900",
+  "loading": null,
+  "original": null,
+  "targets": [],
+  "answers": [],
+  "notice": "当前原型暂不支持这类题目",
+  "noticeClass": "card notice notice-unsupported",
+  "issue": "当前原型只处理求函数性质的问题，不处理不等式或解集。请改成求顶点、对称轴、最值、值域、零点或开口方向。",
+  "graphPoints": 0,
+  "bodyScrollWidth": 1280,
+  "requestAnswerVisible": false,
+  "screenshot": "E:\\Github\\math-visual-learning\\reports\\qa/desktop-unsupported.png"
+}

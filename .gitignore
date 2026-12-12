@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dist-server/
+*.tsbuildinfo
+npm-audit.json
+vitest-report.json
+package-lock.json

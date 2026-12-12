@@ -1,0 +1,16 @@
+{
+  "name": "mobile-clarification",
+  "text": "已知 y=x²-4x+3 和 y=x+1，求交点。",
+  "viewport": "390x844",
+  "loading": null,
+  "original": null,
+  "targets": [],
+  "answers": [],
+  "notice": "需要补充题目信息",
+  "noticeClass": "card notice notice-clarification",
+  "issue": "当前原型一次只处理一个二次函数。请明确本题需要分析的函数。",
+  "graphPoints": 0,
+  "bodyScrollWidth": 390,
+  "requestAnswerVisible": false,
+  "screenshot": "E:\\Github\\math-visual-learning\\reports\\qa/mobile-clarification.png"
+}

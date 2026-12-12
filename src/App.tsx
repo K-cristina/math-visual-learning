@@ -21,11 +21,15 @@ function Graph({ data }: { data: QuadraticReasoningData }) {
 }
 
 function StatusPanel({ result }: { result: StageResult<QuadraticReasoningData> }) {
-  const title = result.status === "needs_clarification" ? "需要补充题目信息"
-    : result.status === "unsupported" ? "当前原型暂不支持这类题目" : "题目处理失败";
+  const meta = result.status === "needs_clarification"
+    ? { tag: "需要澄清", title: "需要补充题目信息", className: "notice-clarification" }
+    : result.status === "unsupported"
+      ? { tag: "暂不支持", title: "当前原型暂不支持这类题目", className: "notice-unsupported" }
+      : { tag: "处理失败", title: "题目处理失败", className: "notice-failed" };
   return (
-    <section className="card notice" role="status">
-      <h2>{title}</h2>
+    <section className={`card notice ${meta.className}`} role="status">
+      <small className="status-tag">{meta.tag}</small>
+      <h2>{meta.title}</h2>
       {result.issues.map((item) => <p key={item.code}>{item.message}</p>)}
       {result.uncertainty.map((item) => <p className="muted" key={item}>{item}</p>)}
     </section>
@@ -40,6 +44,7 @@ export default function App() {
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (loading) return;
     if (!problem.trim()) { setError("请先输入一道二次函数题目。"); return; }
     setLoading(true);
     setError("");
@@ -64,7 +69,7 @@ export default function App() {
 
   return (
     <main className="wrap">
-      <header><b className="mark">N</b><b>northstar</b><span>交互原型 · 0.2</span></header>
+      <header><b className="mark">N</b><b>northstar</b><span>交互原型 · 0.3</span></header>
       <section className="hero">
         <small>MATHEMATICAL REASONING, MADE VISIBLE</small>
         <h1>把一道题讲清楚，<em>从理解结构开始。</em></h1>
@@ -86,8 +91,31 @@ export default function App() {
       {data && (
         <>
           <section className="result-heading">
-            <div><small>题目识别成功 · {data.engine}</small><h2>{data.normalized_expression}</h2><p>{data.interpretation.requested}</p></div>
+            <div>
+              <small>题目识别成功 · {data.engine}</small>
+              <h2>{data.normalized_expression}</h2>
+              <p>{data.interpretation.requested}</p>
+            </div>
             <span className="draft-label">草稿 · 未经教师审核</span>
+          </section>
+          <section className="card original-problem" aria-label="原始题目">
+            <small>原始题目（保持不变）</small>
+            <p>{data.original_problem}</p>
+            <div className="target-chips">
+              {data.target_labels.length
+                ? data.target_labels.map((label) => <span className="target-chip" key={label}>识别目标：{label}</span>)
+                : <span className="target-chip">识别目标：一般二次函数分析</span>}
+            </div>
+          </section>
+          <section className="card answer-panel" aria-label="直接回答">
+            <small>{data.targets.length ? "直接回答 · 按题目要求排序" : "一般分析 · 函数主要性质"}</small>
+            {data.answers.map((answer) => (
+              <div className="answer-item" key={answer.target}>
+                <b>{answer.label}</b>
+                <p className="answer-text">{answer.answer}</p>
+                <p className="muted">{answer.reasoning}</p>
+              </div>
+            ))}
           </section>
           <div className="columns">
             <section className="card">
@@ -112,7 +140,7 @@ export default function App() {
                 <div><small>对称轴</small><b>{data.conclusion.axis}</b></div>
                 <div><small>开口</small><b>{data.conclusion.opening === "up" ? "向上" : "向下"}</b></div>
               </div>
-              <div className="conclusion"><h3>结论</h3>
+              <div className="conclusion"><h3>完整计算结果（供核对）</h3>
                 <p>{data.conclusion.extremum.kind === "minimum" ? "最小值" : "最大值"}：<strong>{fmt(data.conclusion.extremum.value)}</strong></p>
                 <p>值域：<strong>{data.conclusion.range}</strong></p>
                 <p>判别式：<strong>Δ = {fmt(data.conclusion.discriminant)}</strong></p>

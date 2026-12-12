@@ -1,0 +1,32 @@
+{
+  "name": "desktop-success",
+  "text": "已知二次函数 y=x²-4x+3，求顶点坐标和最小值。",
+  "viewport": "1280x900",
+  "loading": {
+    "disabled": true,
+    "text": "正在分析…",
+    "busy": "true"
+  },
+  "original": "已知二次函数 y=x²-4x+3，求顶点坐标和最小值。",
+  "targets": [
+    "识别目标：顶点",
+    "识别目标：最值"
+  ],
+  "answers": [
+    {
+      "label": "顶点",
+      "answer": "顶点坐标为 (2, -1)。"
+    },
+    {
+      "label": "最值",
+      "answer": "最小值为 -1，在 x = 2 时取得。"
+    }
+  ],
+  "notice": null,
+  "noticeClass": null,
+  "issue": null,
+  "graphPoints": 1417,
+  "bodyScrollWidth": 1280,
+  "requestAnswerVisible": true,
+  "screenshot": "E:\\Github\\math-visual-learning\\reports\\qa/desktop-success.png"
+}
