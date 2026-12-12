@@ -13,7 +13,7 @@ The third layer exists to make Northstar's core product capabilities faster to b
 
 It is not a separate research program whose completion gates product development. It supplies the minimum curriculum, knowledge, quality, workflow, and interface support required by the current product scope.
 
-**V1 boundary:** quadratic functions. The long-term junior-high/senior-high curriculum ambition in DR-005 must not be interpreted as approval to implement the full curriculum in V1.
+**V1 boundary (DR-006):** Grade 10 students; junior-high prerequisite mathematics through Grade 10 curriculum. Quadratic functions remain a technical validation module, not the sole V1 topic. This does not imply full senior-high curriculum coverage.
 
 ## 2. Management model
 
@@ -37,12 +37,12 @@ Owner roles are accountable roles, not claims that a specific person has been as
 - **Inputs:** DR-003/004/005; `product/northstar-v1-scope.md`; NORTHSTAR-001 source baseline; NORTHSTAR-002 coverage matrix.
 - **Outputs:** V1 curriculum handoff, source traceability status, unresolved gap list.
 - **Dependencies:** Existing NORTHSTAR-001 and NORTHSTAR-002 work. Do not create duplicate tasks or copy canonical matrices.
-- **Acceptance:** Quadratic functions are explicit as V1 boundary; long-term coverage is separated from V1; relevant claims have source traceability or are marked unresolved; no full-curriculum expansion.
+- **Acceptance:** Grade 10 target and junior-high-to-Grade-10 scope are source-traceable; required coverage is separated from later senior-high content; unresolved mappings are explicit; scope claims are not confused with implemented support.
 - **Current status:** Planned closeout. Existing artifacts must be inspected and reviewed before marking complete.
 
 ### PS-002 — MVP mathematics test set and review rubric
 
-- **Objective:** Establish a repeatable quality gate for the quadratic-function V1 experience.
+- **Objective:** Establish a repeatable quality gate for the junior-high-to-Grade-10 V1 experience.
 - **Inputs:** V1 scope Sections 8–11; `evaluations/quadratic-function-test-set-v0.2-zh.md`; known Q12 defects in explanation examples v0.4.
 - **Outputs:** Candidate release-set proposal, correctness and teaching-quality rubric, capability-to-test mapping, regression report format.
 - **Dependencies:** Can start immediately. Release-set approval depends on review of candidate items and correction/independent checking of Q12 if included.
@@ -51,7 +51,7 @@ Owner roles are accountable roles, not claims that a specific person has been as
 
 ### PS-003 — Bounded MVP knowledge-graph support
 
-- **Objective:** Supply only the knowledge relationships needed by quadratic-function V1.
+- **Objective:** Supply the knowledge relationships required across the declared junior-high-to-Grade-10 V1 scope, prioritized by actual product problems.
 - **Inputs:** DR-005; NORTHSTAR-003 schema; NORTHSTAR-004 relationship semantics; NORTHSTAR-005 representative validation; V1 scope.
 - **Outputs:** Minimal schema/query contract or fixture, quadratic-function prerequisite mapping, deferred-capability list.
 - **Dependencies:** Reuse NORTHSTAR-003/004/005. A stable minimal contract is sufficient for product consumption; full graph completion is not a development prerequisite.
@@ -127,3 +127,8 @@ Review the five workstreams at each meaningful product milestone. The review ask
 5. Is the next user-visible product milestone still moving forward?
 
 The governing success measure is earlier delivery of a usable Northstar experience with reliable mathematical explanations, not completion of the support system itself.
+
+
+## Approved scope amendment — DR-006 (2026-12-12)
+
+DR-006 replaces the quadratic-functions-only V1 boundary. V1 targets Grade 10 students and covers junior-high prerequisite mathematics through Grade 10 mathematics. Quadratic functions remain the existing technical validation module. PS-001, PS-002, PS-003 and PS-005 must be re-baselined to this scope. Full senior-high curriculum coverage beyond Grade 10 remains out of scope unless separately approved. No topic is product-supported solely because it exists in the curriculum inventory or knowledge graph.
