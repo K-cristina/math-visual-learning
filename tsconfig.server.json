@@ -11,5 +11,6 @@
     "types": ["node"],
     "noEmitOnError": true
   },
-  "include": ["server/**/*.ts", "src/quadratic.ts", "src/contracts.ts"]
+  "include": ["server/**/*.ts", "src/quadratic.ts", "src/contracts.ts"],
+  "exclude": ["server/**/*.test.ts"]
 }

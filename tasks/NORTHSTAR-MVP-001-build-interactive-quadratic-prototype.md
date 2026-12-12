@@ -1,9 +1,13 @@
 # NORTHSTAR-MVP-001 — Build the First Interactive Quadratic-Function Reasoning Prototype
 
-- Status: In Progress — expression prototype quality gate passed; natural-language text input and provider-neutral server reasoning API implemented; current integration CI pending
-- Priority: P0
-- Governing decisions: DR-004 and DR-005
-- Owner: Project owner / AI work partner
+- **Status:** In Progress — expression prototype quality gate passed; natural-language text input and provider-neutral server API implemented; automated validation passed; manual browser smoke test remains.
+- **Priority:** P0
+- **Governing decisions:** DR-004 and DR-005
+- **Owner:** Project owner / AI work partner
+
+## Objective
+
+Deliver the smallest end-to-end Northstar experience that lets a learner submit a quadratic-function problem and receive a structured, mathematically grounded explanation with a consistent visual representation.
 
 ## System-level delivery principle
 
@@ -11,75 +15,96 @@ AI Work System's primary value is not increasing process completeness; it is sho
 
 ## Repository audit
 
-The master branch was inspected before implementation.
+The original `master` branch was inspected before implementation.
 
-- No existing application source code, frontend framework, backend service, package manifest, or build configuration was found.
-- The technical directory contains only a placeholder file.
-- Reusable assets are product decisions, V1 scope, explanation specification (subject to DR-004 alignment), quadratic-function candidate test set, and existing explanation examples.
-- No application code needs refactoring. A new web application scaffold is required.
+- No application source code, frontend framework, backend service, package manifest, or build configuration existed.
+- `technical/` contained only a placeholder.
+- Reusable assets were DR-004, DR-005, V1 Scope v0.2, product definition, explanation specification (subject to DR-004 alignment), quadratic candidate test set, and reviewed product artifacts.
+- No application code needed refactoring. A new web application scaffold was required.
 - The current explanation specification includes interactive prompts and feedback behavior that are not V1 requirements under DR-004.
+- Product-support capability contracts and math-quality rubric are drafts; they guide implementation but do not certify any generated explanation as approved.
 
-## Initial technical direction
+## Technical implementation
 
-- React + TypeScript + Vite single-page web prototype.
-- Keep deterministic quadratic calculations separate from presentation.
-- Generate the graph and explanation from the same parsed coefficients.
-- No account, profile, database, OCR, adaptive tutoring, or deployment in this slice.
-- This first slice supports a constrained quadratic expression and a rule-based explanation. It is not a general natural-language AI solver.
-- Never place model API keys in browser code. Any later model integration must be server-side.
+- React + TypeScript + Vite browser application.
+- Deterministic quadratic mathematics remains separate from presentation.
+- Node HTTP server exposes a local reasoning API; Vite proxies `/api` to it in development.
+- A provider-neutral `ReasoningProvider` interface separates the API from the current deterministic rule-based provider.
+- No database, accounts, student profiles, image storage, external model call, or deployment.
+- No model API keys are exposed to the browser.
 
-## Initial user journey
+## Phase A — Expression prototype quality gate
 
-1. Open the web page.
-2. Enter a supported quadratic expression in the form y = ax² + bx + c.
-3. Submit and see the recognized function.
-4. Read the structure, completing-square rationale and derivation, vertex, axis, extremum, range, and roots where applicable.
-5. Inspect a graph generated from the same coefficients.
+- Strict parsing for a bounded quadratic polynomial.
+- Decimal coefficients, omitted unit coefficients, repeated like terms, and explicit multiplication are supported.
+- Malformed and unsupported input is rejected.
+- Vertex, discriminant, roots, extremum, range, and graph geometry are derived from the same coefficients.
+- Numerically stable root calculation and graph-axis visibility checks are covered by tests.
+- Completing-the-square steps are shown in the explanation.
 
-## Current supported input boundary
+## Phase B — Natural-language text input and server API
 
-- Input: a quadratic polynomial with optional `y =` or `f(x) =` prefix.
-- Supports decimal coefficients, omitted unit coefficients, repeated like terms, and explicit multiplication symbols.
-- Terms must be separated by explicit plus or minus operators.
-- Coefficient absolute values must not exceed 1,000,000; the absolute value of the quadratic coefficient must be at least 0.000000000001.
-- General natural-language questions, inequalities, systems, image input, and non-quadratic expressions are not supported.
+### User journey
+
+1. Learner enters one simplified-Chinese problem in natural language.
+2. The text must contain exactly one explicit `y = ...` or `f(x) = ...` quadratic expression.
+3. The server preserves the original problem and records the extracted expression's source span.
+4. The provider returns one of `success`, `needs_clarification`, `unsupported`, or `failed`.
+5. On success, the browser renders interpretation, mathematical structure, strategy, reasoning steps, conclusions, and graph geometry.
+6. The result is labeled `draft`; no teacher review or learning-effectiveness claim is implied.
+
+### Initial supported boundary
+
+- Simplified-Chinese text.
+- One explicit quadratic-function expression.
+- Vertex, axis of symmetry, opening direction, extremum, range, and real roots.
+- A unique function expression; multiple functions return clarification rather than arbitrary selection.
+
+Explicitly unsupported:
+- image input/OCR;
+- word problems requiring mathematical modeling;
+- quadratic inequalities and sign-interval solutions;
+- systems, multiple-function intersections, calculus, and non-quadratic topics;
+- multi-turn tutoring, answer collection, student profiles, or adaptive feedback.
 
 ## Acceptance criteria
 
-- [ ] App installs and runs locally using documented commands.
-- [ ] Supported quadratic expressions produce a structured explanation.
-- [x] Unsupported and malformed input is rejected with a clear message, not guessed.
-- [x] Decimal coefficients, omitted unit coefficients, and repeated like terms are handled correctly.
-- [ ] Vertex, roots, discriminant, extremum, and range are correct for test cases.
+- [x] React application scaffold and production build configuration exist.
+- [x] Quadratic expression parser rejects malformed and unsupported input.
+- [x] Decimal coefficients, omitted unit coefficients, repeated terms, and explicit multiplication are supported.
+- [x] Vertex, roots, discriminant, extremum, and range are generated from deterministic calculations.
 - [x] Numerically ill-conditioned roots are handled without avoidable cancellation.
-- [ ] Graph and explanation use the same parsed coefficients; axes are shown only when within the plotted domain.
-- [x] Unit tests pass, including malformed inputs, decimal coefficients, repeated terms, numerical stability, and graph-axis visibility.
-- [x] Full Vite production build passes.
-- [ ] Layout is usable on desktop and mobile.
-- [ ] No claim of arbitrary AI problem understanding or verified learning outcomes is made.
-- [ ] Later usability test includes at least five target students; this is not satisfied by code completion.
+- [x] Graph geometry is generated from the same coefficients as the explanation.
+- [x] Completing-the-square derivation is presented as ordered, justified steps.
+- [x] `GET /api/health` and `POST /api/reason` are covered by HTTP integration tests.
+- [x] API returns typed success, clarification, unsupported, and failure states.
+- [x] Original problem text and extracted expression provenance are preserved.
+- [x] Multiple expressions are not silently resolved by choosing one.
+- [x] Unsupported quadratic inequalities are explicitly rejected.
+- [x] All generated explanations remain labeled `draft`.
+- [x] No model key or student-level data is used.
+- [x] GitHub Actions installs dependencies, runs tests, checks the server and frontend build, and fails on high/critical dependency vulnerabilities.
+- [ ] Manual browser smoke test confirms the two-terminal local startup and UI behavior.
+- [ ] Desktop and mobile layout are visually checked.
+- [ ] At least five target students complete a later usability session; code completion alone does not satisfy this.
+- [ ] Product owner selects a model provider and approves the mathematical validation boundary before any model-backed provider is connected.
+- [ ] Image input and OCR are implemented and separately verified before claiming the complete V1 scope is met.
 
 ## Current evidence
 
-- Audited master HEAD: ae8d0c2cad5b9a6582bc7435e2c21a9901a14d5f.
-- Read AGENTS.md, README.md, DR-004, DR-005, V1 Scope v0.2, Product Definition v0.2, Explanation Specification v0.1, and quadratic evaluation artifacts.
-- No application implementation existed on the audited default branch.
-- Baseline GitHub Actions run for commit 825d19a completed successfully: npm install, npm test, and npm run build all passed. This predates the current hardening changes and is not evidence that the current head has passed.
-- The current hardening batch adds strict term parsing, coefficient bounds, scale-relative discriminant tolerance, numerically stable quadratic roots, graph-axis visibility, and explicit completing-the-square steps.
-- GitHub Actions run 48936363607 for current HEAD 777b8b29c9a8a0e8c33164486250c657518bfeda completed successfully. npm install, npm test, and npm run build all passed.
-- The added test suite covers valid upward/downward parabolas, repeated roots, decimals, omitted unit coefficients, repeated like terms, malformed input, coefficient bounds, numerical stability for roots of very different magnitudes, small-number formatting, and graph-axis visibility.
+- Original repository audit baseline: master HEAD `ae8d0c2cad5b9a6582bc7435e2c21a9901a14d5f`.
+- The expression-only prototype was merged through PR #3. PR #3 was merged at commit `3aa21b9f26be0560ec79637b3eafb3913780161b`.
+- The natural-language/API follow-up is on `northstar-mvp-001/interactive-quadratic-prototype`, after the PR #3 merge.
+- GitHub Actions run `48937263343` for current code head `c396130d6c5f55dcf7e549c26499b2f34d391178` completed successfully:
+  - `npm install`: passed
+  - dependency audit: 0 vulnerabilities
+  - Vitest: 3 test files, 28 tests passed
+  - `npm run build`: passed
+- HTTP integration tests cover health, successful natural-language reasoning, empty input, and non-JSON requests.
+- Provider tests cover expression extraction, provenance, clarification, multiple functions, unsupported inequalities, and preservation of original text.
+- No manual browser smoke test or student usability test has been performed.
+- No model provider has been selected or connected.
 
-## Natural-language input and server-side reasoning interface
+## Next action
 
-- Accept one simplified-Chinese text problem containing exactly one explicit `y = ...` or `f(x) = ...` quadratic expression.
-- Preserve the original problem and record the extracted expression's source span.
-- Return typed `success`, `needs_clarification`, `unsupported`, or `failed` states.
-- Keep reasoning behind a provider-neutral `ReasoningProvider` interface. The first implementation is deterministic and rule-based; no model provider has been selected or connected.
-- Return structured interpretation, structure, strategy, reasoning steps, conclusions, and graph geometry.
-- Do not support image input, word-problem modeling, inequalities, multiple-function intersections, or multi-turn tutoring in this slice.
-- Mark all generated explanations as `draft`; no teacher review or release approval is implied.
-
-## Current validation evidence
-
-- Expression-based quality gate passed on the prior branch head: GitHub Actions run 48936483883, including install, unit tests, and production build.
-- New API and UI integration requires its own CI pass and endpoint tests before acceptance.
+Run the app locally in two terminals (`npm run dev:server`, then `npm run dev`) and complete a manual browser smoke test. After that, resolve the model-provider decision and validation boundary before adding a model-backed provider. Do not deploy without explicit approval.
