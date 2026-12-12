@@ -317,3 +317,12 @@ Do not resolve these by assumption inside implementation. Record decisions and u
 Changes to the approved V1 scope require a recorded product decision. Changes to capability inputs/outputs, error states, or acceptance evidence require a version update and impact review of linked tests and implementation tasks.
 
 This document is a draft contract baseline. It does not claim that any capability is implemented, integrated, mathematically verified, or release-approved.
+
+
+## 12. Scope amendment — DR-006 (2026-12-12)
+
+The topic boundary in this draft is superseded. V1 targets Grade 10 students and covers junior-high prerequisite mathematics through Grade 10 mathematics. Quadratic functions are the first completed technical validation module, not the sole V1 topic.
+
+CAP-01–CAP-06 remain the six product capabilities, but their contracts must be generalized to a topic-neutral shared envelope plus typed topic-specific modules. The quadratic-specific implementation types in the current code are not the system-wide contract. Each topic module must declare supported problem types, structures, strategies, outputs, unsupported cases, and mathematical validation evidence.
+
+The end-to-end acceptance scenario must be exercised on representative problems across the declared V1 scope. Do not claim topic support based on curriculum/graph presence alone. This v0.1 document remains a draft until Foundation 001 and the capability-to-problem-to-test matrix are reviewed.
