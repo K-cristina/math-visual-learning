@@ -36,7 +36,7 @@ The 2026-12-12 source-currency check found no formally issued replacement mathem
 
 | Requirement ID | Curriculum domain / official topic | Course type | Stage / grade | Printed page(s) | Candidate module grouping (provisional) | Long-term coverage | V1 delivery relation | Evidence / review |
 |---|---|---|---|---:|---|---|---|---|
-| JH-NA-01 | Number and algebra — rational numbers | National compulsory curriculum | JH fourth stage, grades 7–9 | 53–54 | Number systems; order; absolute value; powers; operations | In scope | Foundation only; not a separate V1 topic | Source-extracted; D-07 not applicable |
+| JH-NA-01 | Number and algebra — rational numbers | National compulsory curriculum | JH fourth stage, grades 7–9 | 53–54 | Number systems; order; absolute value; powers; operations | In scope | Foundation only; not a separate V1 topic | Source-extracted |
 | JH-NA-02 | Number and algebra — real numbers and radicals | National compulsory curriculum | JH fourth stage, grades 7–9 | 54–55 | Real-number system; irrational numbers; roots; radicals; approximation | In scope | Foundation only | Source-extracted |
 | JH-NA-03 | Number and algebra — algebraic expressions | National compulsory curriculum | JH fourth stage, grades 7–9 | 55–56 | Algebraic expressions; polynomial operations; identities; factorization | In scope | Foundation only | Source-extracted |
 | JH-NA-04 | Equations — linear/quadratic equations and systems | National compulsory curriculum | JH fourth stage, grades 7–9 | 56–57 | Equations; solution sets; discriminant; root–coefficient relation | In scope | Supporting knowledge only; not independent V1 expansion | Source-extracted; optional simple three-variable systems retained as optional |
@@ -83,7 +83,7 @@ The 2026-12-12 source-currency check found no formally issued replacement mathem
 | SH-C-02 | Preparatory knowledge — logical language | Compulsory | Senior high | 14–17 | Propositions; quantifiers; implication; necessary/sufficient conditions | In scope | Reasoning context only; not a separate V1 topic | Source-extracted |
 | SH-C-03 | Preparatory knowledge — equality and inequality | Compulsory | Senior high | 14–17 | Equality/inequality properties; equivalent transformations | In scope | Supporting mathematical foundation only | Source-extracted |
 | SH-C-04 | Quadratic equations/inequalities through functions | Compulsory | Senior high | 14–17 | Function zeros; root count; sign analysis; function-equation-inequality links | In scope | Direct conceptual support for quadratic-function V1; exact boundary remains in V1 scope | Source-extracted |
-| SH-C-05 | Function concept and properties | Compulsory | Senior high | 18–20 | Function abstraction; domain/range; monotonicity; extrema; parity/periodicity; representations | In scope | Select quadratic-function subset only | Source-extracted audit |
+| SH-C-05 | Function concept and properties | Compulsory | Senior high | 18–20 | Function abstraction; domain/range; monotonicity; extrema; parity/periodicity; representations | In scope | Select quadratic-function subset only | Source-extracted |
 | SH-C-06 | Power, exponential and logarithmic functions | Compulsory | Senior high | 19–21 | Power/exponential/logarithmic functions; laws; inverse relationship | In scope | Outside V1 topic boundary | Source-extracted audit |
 | SH-C-07 | Trigonometric functions | Compulsory | Senior high | 20–22 | Radians; unit circle; trigonometric functions; identities; graphs | In scope | Outside V1 topic boundary | Source-extracted audit |
 | SH-C-08 | Function applications | Compulsory | Senior high | 22–24 | Function modeling; parameter interpretation; equation solving | In scope | Only if directly within approved quadratic-function test scope | Source-extracted |
@@ -139,7 +139,7 @@ The following links are **continuity hypotheses**, not approved prerequisite edg
 4. Senior-high grade-level placement is not assigned. The matrix preserves course type and choice status instead.
 5. Elective A–E topic families are not exhaustively atomized and require separate school/provider/textbook mappings.
 6. Academic-quality and implementation requirements are included as curriculum/outcome/mapping layers, not mathematical knowledge modules.
-7. D-07 remains open: overlapping senior-high printed-page ranges have not been audited page-by-page against the complete PDFs. In particular, SH-C-05/06/07 and SH-SC-03/04/06/07 must not be treated as page-verified at bullet-level granularity.
+7. D-07 remains open: overlapping senior-high printed-page ranges have not been audited page-by-page against the complete PDFs. The affected selective-compulsory ranges are SH-SC-03/04 and SH-SC-06/07; these must not be treated as page-verified at bullet-level granularity.
 8. The V1 quadratic-function boundary is a release boundary, not a claim that every junior-high and senior-high quadratic-function requirement is already implemented or approved for learner use. The V1 scope document and its test/review gates remain authoritative.
 
 ## 7. Review requirements before freezing
