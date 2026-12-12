@@ -213,3 +213,10 @@ A test is **Passed** only when it was executed against a named product version a
 - The Q12 defect mentioned in V1 Scope v0.2 concerns explanation examples v0.4. The source file for those examples was not located during this task execution; that defect remains an explicit unresolved blocker for using Q12 as a learner-facing reference example.
 - No candidate or generated explanation is approved by this rubric document alone.
 - The exact controlled-release subset and any mandatory human-review-before-display policy remain product-owner decisions.
+
+
+## 10. Scope amendment — DR-006 (2026-12-12)
+
+This rubric's quadratic-only scope is superseded. The quality gates remain applicable across V1: junior-high prerequisite mathematics through Grade 10 mathematics for Grade 10 primary users. The quadratic candidate pool remains one domain-specific validation suite, not the full V1 evaluation set.
+
+Foundation 001 must extend the test-to-capability mapping and create representative product-evaluation items for prioritized Grade 10 modules. Each topic requires domain-appropriate mathematical checks; do not force graph checks onto topics where graphs are not relevant. Keep student learning/transfer research separate from product correctness evaluation. This amendment does not promote any draft item to teacher-reviewed or approved status.
