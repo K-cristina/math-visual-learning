@@ -3,7 +3,7 @@
 - Register version: 0.3
 - Last checked: 2026-12-12
 - Decision baseline: DR-005
-- Status: Official standard documents and current catalog entries verified; no later replacement mathematics standard identified in the sources checked. Detailed teacher review remains open.
+- Status: Official standard documents and current catalog entries verified; no later replacement mathematics standard identified in the sources checked. Human review recorded as Approved with corrections; post-review correction pass completed; D-07 printed-page audit remains open.
 
 ## Purpose and authority
 
@@ -52,6 +52,10 @@ Findings:
 
 Conclusion:
 For the current Northstar baseline, use the 2022 junior-high mathematics standard and the 2017 senior-high mathematics standard revised in 2020. This is a bounded, source-documented finding, not a guarantee against a future revision or proof that no unindexed document exists. Re-check the Ministry and Institute catalogues before NORTHSTAR-002 freezes its matrix and whenever a relevant notice is published.
+
+## Post-review status (2026-12-12)
+
+The NORTHSTAR-001 human review is recorded in `curriculum/review/northstar-001-teacher-review-checklist.md` with the outcome "Approved with corrections". The correction pass addressed D-01, D-02, D-03, D-04, D-05, D-06, D-08 and D-09. D-07 remains open because the overlapping senior-high printed-page ranges have not all been audited page-by-page against the complete PDFs. The official source identities and editions remain unchanged. NORTHSTAR-002 may prepare a draft coverage matrix, carrying the D-07 caveat and preserving optional/course status.
 
 ## Source governance
 
