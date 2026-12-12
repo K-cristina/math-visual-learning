@@ -58,7 +58,8 @@ Local commands:
 
 ```bash
 npm install
-npm run dev
+npm run dev:server  # terminal 1
+npm run dev         # terminal 2
 npm test
 npm run build
 ```
