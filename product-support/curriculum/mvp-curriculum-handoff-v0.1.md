@@ -99,3 +99,12 @@ PS-001's V1 boundary handoff can be used now. Full NORTHSTAR-002 matrix completi
 **Not claimed complete:** full curriculum matrix, full atomic knowledge coverage, D-07 page audit, canonical knowledge graph, or controlled-release evaluation subset.
 
 PS-001 remains **In progress** until H-01 is reconciled and the V1-relevant source/coverage handoff is accepted by the product owner. No full-curriculum expansion is authorized by this document.
+
+
+## 11. Scope amendment — DR-006 (2026-12-12)
+
+This handoff's quadratic-only boundary is superseded by DR-006. Northstar V1 targets Grade 10 students and covers junior-high prerequisite mathematics through Grade 10 mathematics. The registered junior-high and senior-high standards remain the source baseline, but Grade 10 mapping must be derived from the actual course structure in the senior-high standard. Do not infer semester placement or textbook sequence without source evidence.
+
+Quadratic functions remain the existing technical validation module. The current requirement rows JH-NA-08, SH-C-04 and SH-C-05 are only a small subset and do not establish full V1 curriculum coverage. Candidate modules and cross-stage links remain hypotheses until reviewed. Foundation 001 must produce the expanded coverage inventory, knowledge-to-capability matrix, gaps, and prioritized module proposal. Until then, the expanded V1 scope is approved as direction but is not implemented or release-ready.
+
+Authority: [DR-006](../../decisions/DR-006-v1-curriculum-capability-expansion.md).
