@@ -46,24 +46,24 @@ export class DeterministicQuadraticProvider implements ReasoningProvider {
     const submissionId = submission.submission_id;
 
     if (submission.locale !== "zh-CN") {
-      return result("unsupported", submissionId, null, [
+      return result<QuadraticReasoningData>("unsupported", submissionId, null, [
         issue("LOCALE_NOT_SUPPORTED", "当前原型暂时只支持简体中文题目。", "error"),
       ]);
     }
     if (/不等式|方程组|两个函数|导数|三角函数|立体几何/.test(text)) {
-      return result("unsupported", submissionId, null, [
+      return result<QuadraticReasoningData>("unsupported", submissionId, null, [
         issue("PROBLEM_TYPE_NOT_SUPPORTED", "当前原型只处理单个二次函数的顶点、对称轴、开口、最值、值域和零点等性质，不处理不等式、方程组或多函数交点。", "error"),
       ]);
     }
 
     const matches = Array.from(text.matchAll(FUNCTION_EXPRESSION));
     if (matches.length === 0) {
-      return result("needs_clarification", submissionId, null, [
+      return result<QuadraticReasoningData>("needs_clarification", submissionId, null, [
         issue("FUNCTION_EXPRESSION_REQUIRED", "请在题目中明确写出一个二次函数表达式，例如：y = x² - 4x + 3。"),
       ], ["未能从题目中定位到带 y = 或 f(x) = 的二次函数表达式。"]);
     }
     if (matches.length > 1) {
-      return result("needs_clarification", submissionId, null, [
+      return result<QuadraticReasoningData>("needs_clarification", submissionId, null, [
         issue("MULTIPLE_FUNCTIONS_FOUND", "当前原型一次只处理一个二次函数。请明确本题需要分析的函数。"),
       ], ["题目中识别到多个函数表达式，无法确定唯一分析对象。"]);
     }
@@ -80,7 +80,7 @@ export class DeterministicQuadraticProvider implements ReasoningProvider {
       const message = error instanceof Error ? error.message : "表达式无法识别。";
       const unsupported = message.includes("二次项系数不能为 0") ||
         message.includes("超出当前原型") || message.includes("不支持范围");
-      return result(unsupported ? "unsupported" : "needs_clarification", submissionId, null, [
+      return result<QuadraticReasoningData>(unsupported ? "unsupported" : "needs_clarification", submissionId, null, [
         issue("QUADRATIC_PARSE_FAILED", message, unsupported ? "error" : "warning"),
       ], unsupported ? [] : ["表达式可能存在缺项、符号或格式歧义。"], [
         { kind: "text_span", start: expressionStart, end: expressionEnd, text: expression },
