@@ -1,0 +1,363 @@
+[
+  {
+    "name": "desktop-initial",
+    "viewport": {
+      "width": 1280,
+      "height": 900,
+      "scale": 1,
+      "mobile": false
+    },
+    "input": null,
+    "checks": [
+      {
+        "name": "application loaded with input visible",
+        "passed": true,
+        "detail": "#problem rendered"
+      }
+    ],
+    "consoleErrors": [
+      {
+        "method": "Log.entryAdded",
+        "params": {
+          "entry": {
+            "source": "network",
+            "level": "error",
+            "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+            "timestamp": 1797064815632.934,
+            "url": "http://127.0.0.1:5173/favicon.ico",
+            "networkRequestId": "18944.17"
+          }
+        }
+      }
+    ],
+    "page": {
+      "title": "Northstar · 数学思维讲解",
+      "heading": "把一道题讲清楚，从理解结构开始。",
+      "defaultInput": "已知二次函数 y = x² - 4x + 3，求顶点坐标、对称轴和最小值。",
+      "submitLabel": "开始分析 →"
+    }
+  },
+  {
+    "name": "desktop-success",
+    "viewport": {
+      "width": 1280,
+      "height": 900,
+      "scale": 1,
+      "mobile": false
+    },
+    "input": "已知二次函数 y=x²-4x+3，求顶点坐标和最小值。",
+    "checks": [
+      {
+        "name": "application loaded with input visible",
+        "passed": true,
+        "detail": "#problem rendered"
+      },
+      {
+        "name": "typed input retained in textarea",
+        "passed": true,
+        "detail": "value matched"
+      },
+      {
+        "name": "loading state blocks repeat submit",
+        "passed": true,
+        "detail": "{\"disabled\":true,\"label\":\"正在分析…\",\"ariaBusy\":\"true\"}"
+      },
+      {
+        "name": "original input displayed",
+        "passed": true,
+        "detail": "已知二次函数 y=x²-4x+3，求顶点坐标和最小值。"
+      },
+      {
+        "name": "explanation steps rendered",
+        "passed": true,
+        "detail": "5 steps"
+      },
+      {
+        "name": "target-oriented answer rendered",
+        "passed": true,
+        "detail": "[\"顶点坐标为 (2, -1)。\",\"最小值为 -1，在 x = 2 时取得。\"]"
+      },
+      {
+        "name": "expected vertex in results",
+        "passed": true,
+        "detail": "[\"顶点(2, -1)\",\"对称轴x = 2\",\"开口向上\"]"
+      },
+      {
+        "name": "expected extremum and discriminant in results",
+        "passed": true,
+        "detail": "完整计算结果（供核对）最小值：-1值域：y ≥ -1判别式：Δ = 4图像与 x 轴交于 x = 1 和 x = 3。"
+      },
+      {
+        "name": "graph rendered with vertex marker",
+        "passed": true,
+        "detail": "{\"present\":true,\"pointCount\":121,\"vertexMarker\":true,\"rect\":{\"x\":700.09375,\"y\":1409.234375,\"width\":426.890625,\"height\":228.6875}}"
+      },
+      {
+        "name": "no browser console/runtime errors",
+        "passed": true,
+        "detail": "[]"
+      }
+    ],
+    "consoleErrors": [],
+    "loading": {
+      "disabled": true,
+      "label": "正在分析…",
+      "ariaBusy": "true"
+    },
+    "result": {
+      "original": "已知二次函数 y=x²-4x+3，求顶点坐标和最小值。",
+      "targets": [
+        "识别目标：顶点",
+        "识别目标：最值"
+      ],
+      "answers": [
+        "顶点坐标为 (2, -1)。",
+        "最小值为 -1，在 x = 2 时取得。"
+      ],
+      "steps": [
+        "识别系数：a = 1，b = -4，c = 3。",
+        "顶点横坐标 h = −b/(2a) = 2；纵坐标 k = c − b²/(4a) = -1。",
+        "顶点式：y = 1(x − 2)² − 1。",
+        "图像上顶点为 (2, -1)。",
+        "a = 1 > 0，开口向上，顶点是最低点，最小值为 -1。"
+      ],
+      "stats": [
+        "顶点(2, -1)",
+        "对称轴x = 2",
+        "开口向上"
+      ],
+      "conclusion": "完整计算结果（供核对）最小值：-1值域：y ≥ -1判别式：Δ = 4图像与 x 轴交于 x = 1 和 x = 3。",
+      "graph": {
+        "present": true,
+        "pointCount": 121,
+        "vertexMarker": true,
+        "rect": {
+          "x": 700.09375,
+          "y": 1409.234375,
+          "width": 426.890625,
+          "height": 228.6875
+        }
+      },
+      "answerFontPx": "18px",
+      "bodyScrollWidth": 1280,
+      "innerWidth": 1280
+    },
+    "screenshot": "E:\\Github\\math-visual-learning\\reports\\qa\\baseline-c/desktop-success.png"
+  },
+  {
+    "name": "desktop-unsupported",
+    "viewport": {
+      "width": 1280,
+      "height": 900,
+      "scale": 1,
+      "mobile": false
+    },
+    "input": "解 x²-4x+3<0。",
+    "checks": [
+      {
+        "name": "application loaded with input visible",
+        "passed": true,
+        "detail": "#problem rendered"
+      },
+      {
+        "name": "typed input retained in textarea",
+        "passed": true,
+        "detail": "value matched"
+      },
+      {
+        "name": "non-success state visible",
+        "passed": true,
+        "detail": "当前原型暂不支持这类题目 / card notice notice-unsupported"
+      },
+      {
+        "name": "no fabricated success result",
+        "passed": true,
+        "detail": "answer panel absent"
+      },
+      {
+        "name": "no browser console/runtime errors",
+        "passed": true,
+        "detail": "[]"
+      }
+    ],
+    "consoleErrors": [],
+    "result": {
+      "notice": "当前原型暂不支持这类题目",
+      "noticeClass": "card notice notice-unsupported",
+      "message": "当前原型只处理求函数性质的问题，不处理不等式或解集。请改成求顶点、对称轴、最值、值域、零点或开口方向。",
+      "fontPx": "24px",
+      "bodyScrollWidth": 1280,
+      "innerWidth": 1280
+    },
+    "screenshot": "E:\\Github\\math-visual-learning\\reports\\qa\\baseline-c/desktop-unsupported.png"
+  },
+  {
+    "name": "mobile-success",
+    "viewport": {
+      "width": 390,
+      "height": 844,
+      "scale": 2,
+      "mobile": true
+    },
+    "input": "已知二次函数 y=x²-4x+3，求顶点坐标和最小值。",
+    "checks": [
+      {
+        "name": "application loaded with input visible",
+        "passed": true,
+        "detail": "#problem rendered"
+      },
+      {
+        "name": "typed input retained in textarea",
+        "passed": true,
+        "detail": "value matched"
+      },
+      {
+        "name": "original input displayed",
+        "passed": true,
+        "detail": "已知二次函数 y=x²-4x+3，求顶点坐标和最小值。"
+      },
+      {
+        "name": "explanation steps rendered",
+        "passed": true,
+        "detail": "5 steps"
+      },
+      {
+        "name": "target-oriented answer rendered",
+        "passed": true,
+        "detail": "[\"顶点坐标为 (2, -1)。\",\"最小值为 -1，在 x = 2 时取得。\"]"
+      },
+      {
+        "name": "expected vertex in results",
+        "passed": true,
+        "detail": "[\"顶点(2, -1)\",\"对称轴x = 2\",\"开口向上\"]"
+      },
+      {
+        "name": "expected extremum and discriminant in results",
+        "passed": true,
+        "detail": "完整计算结果（供核对）最小值：-1值域：y ≥ -1判别式：Δ = 4图像与 x 轴交于 x = 1 和 x = 3。"
+      },
+      {
+        "name": "graph rendered with vertex marker",
+        "passed": true,
+        "detail": "{\"present\":true,\"pointCount\":121,\"vertexMarker\":true,\"rect\":{\"x\":35,\"y\":2865.296875,\"width\":320,\"height\":171.421875}}"
+      },
+      {
+        "name": "no horizontal overflow",
+        "passed": true,
+        "detail": "390 <= 390"
+      },
+      {
+        "name": "graph not clipped horizontally",
+        "passed": true,
+        "detail": "{\"x\":35,\"y\":2865.296875,\"width\":320,\"height\":171.421875}"
+      },
+      {
+        "name": "answer text readable",
+        "passed": true,
+        "detail": "18px"
+      },
+      {
+        "name": "no browser console/runtime errors",
+        "passed": true,
+        "detail": "[]"
+      }
+    ],
+    "consoleErrors": [],
+    "result": {
+      "original": "已知二次函数 y=x²-4x+3，求顶点坐标和最小值。",
+      "targets": [
+        "识别目标：顶点",
+        "识别目标：最值"
+      ],
+      "answers": [
+        "顶点坐标为 (2, -1)。",
+        "最小值为 -1，在 x = 2 时取得。"
+      ],
+      "steps": [
+        "识别系数：a = 1，b = -4，c = 3。",
+        "顶点横坐标 h = −b/(2a) = 2；纵坐标 k = c − b²/(4a) = -1。",
+        "顶点式：y = 1(x − 2)² − 1。",
+        "图像上顶点为 (2, -1)。",
+        "a = 1 > 0，开口向上，顶点是最低点，最小值为 -1。"
+      ],
+      "stats": [
+        "顶点(2, -1)",
+        "对称轴x = 2",
+        "开口向上"
+      ],
+      "conclusion": "完整计算结果（供核对）最小值：-1值域：y ≥ -1判别式：Δ = 4图像与 x 轴交于 x = 1 和 x = 3。",
+      "graph": {
+        "present": true,
+        "pointCount": 121,
+        "vertexMarker": true,
+        "rect": {
+          "x": 35,
+          "y": 2865.296875,
+          "width": 320,
+          "height": 171.421875
+        }
+      },
+      "answerFontPx": "18px",
+      "bodyScrollWidth": 390,
+      "innerWidth": 390
+    },
+    "screenshot": "E:\\Github\\math-visual-learning\\reports\\qa\\baseline-c/mobile-success.png"
+  },
+  {
+    "name": "mobile-unsupported",
+    "viewport": {
+      "width": 390,
+      "height": 844,
+      "scale": 2,
+      "mobile": true
+    },
+    "input": "解 x²-4x+3<0。",
+    "checks": [
+      {
+        "name": "application loaded with input visible",
+        "passed": true,
+        "detail": "#problem rendered"
+      },
+      {
+        "name": "typed input retained in textarea",
+        "passed": true,
+        "detail": "value matched"
+      },
+      {
+        "name": "non-success state visible",
+        "passed": true,
+        "detail": "当前原型暂不支持这类题目 / card notice notice-unsupported"
+      },
+      {
+        "name": "no fabricated success result",
+        "passed": true,
+        "detail": "answer panel absent"
+      },
+      {
+        "name": "no horizontal overflow in error state",
+        "passed": true,
+        "detail": "390 <= 390"
+      },
+      {
+        "name": "error state readable",
+        "passed": true,
+        "detail": "24px"
+      },
+      {
+        "name": "no browser console/runtime errors",
+        "passed": true,
+        "detail": "[]"
+      }
+    ],
+    "consoleErrors": [],
+    "result": {
+      "notice": "当前原型暂不支持这类题目",
+      "noticeClass": "card notice notice-unsupported",
+      "message": "当前原型只处理求函数性质的问题，不处理不等式或解集。请改成求顶点、对称轴、最值、值域、零点或开口方向。",
+      "fontPx": "24px",
+      "bodyScrollWidth": 390,
+      "innerWidth": 390
+    },
+    "screenshot": "E:\\Github\\math-visual-learning\\reports\\qa\\baseline-c/mobile-unsupported.png"
+  }
+]
