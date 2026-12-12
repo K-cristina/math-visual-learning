@@ -95,14 +95,16 @@ export function fmt(value: number): string {
   return Number(value.toPrecision(6)).toString();
 }
 
-export function graph(analysis: Analysis): {
+export type GraphGeometry = {
   points: string;
   axisX: number;
   axisY: number;
   vertexX: number;
   vertexY: number;
   showYAxis: boolean;
-} {
+};
+
+export function graph(analysis: Analysis): GraphGeometry {
   const { a, b, c, h, k } = analysis;
   const width = 560, height = 300;
   const radius = Math.max(3, (Math.sqrt(Math.abs(k)) / Math.sqrt(Math.abs(a))) * 1.8, Math.abs(h) * 0.55 + 2);
