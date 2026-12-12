@@ -1,4 +1,4 @@
-import type { Analysis, GraphGeometry } from "./quadratic";
+import type { Analysis, GraphGeometry } from "./quadratic.js";
 
 export type StageStatus = "success" | "needs_clarification" | "unsupported" | "failed";
 export interface ProblemSubmission {
