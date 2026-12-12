@@ -100,3 +100,32 @@ Two items are blocking for use as NORTHSTAR-002 input: **D-01** (the Pythagorean
   - `decisions/DR-005-northstar-curriculum-and-knowledge-architecture.md`
   - 《义务教育数学课程标准（2022年版）》; 《普通高中数学课程标准（2017年版2020年修订）》 (standard titles/edition versions only; full-text page verification outstanding — see D-07)
 - Verification: 人工核对完成（Human review confirmed）— 核对人 ktn（高级教师 / Senior Teacher），核对日期 2026-12-12
+
+
+---
+
+## Post-review correction log — 2026-12-12
+
+This appendix records project-side changes after the reviewer signed the original "Approved with corrections" outcome. It does not rewrite the reviewer's original judgments or imply that the reviewer re-approved the corrected files.
+
+| Defect | Post-review action | Status | Evidence / caveat |
+|---|---|---|---|
+| D-01 | Added Pythagorean theorem and converse explicitly to JH-GEO-03; added candidate continuity link X-08. | Resolved in extraction log v0.4 | Official 2022 standard, figure-properties section, printed p. 66. |
+| D-02 | Replaced mixed-language phrase with "local characteristic courses". | Resolved | Text correction in SH-E-05. |
+| D-03 | Added explicit entity-type tags to every candidate-module cell; documented type vocabulary and granularity rules; split obvious compound entries where practical. | Resolved for this bounded inventory pass | This does not create canonical IDs or a final knowledge graph. NORTHSTAR-003 must still validate atomicity and schema fit. |
+| D-04 | Confirmed mathematical induction is marked with an asterisk in the senior-high sequences content. | Resolved | Official standard, printed p. 38; preserve as optional content. |
+| D-05 | Confirmed quartiles and their relationship to box plots are explicit fourth-stage requirements; recorded the junior-high starred three-variable-system item as optional. | Resolved | Official 2022 standard, printed pp. 56 and 74; asterisked content is not an examination requirement. |
+| D-06 | Added quadratic discriminant and root–coefficient relationship explicitly to JH-NA-04. | Resolved | Official 2022 standard, printed p. 56; both are explicit required statements. |
+| D-07 | Did not alter the overlapping senior-high page ranges. | Open — low | Full printed-page audit of the listed ranges remains outstanding; overlapping ranges may reflect topic sections sharing a printed page. |
+| D-08 | Added X-08 (Pythagorean theorem to distance/vector/analytic geometry), X-09 (factorization/identities to later algebraic transformations), and X-10 (quadratic discriminant/root–coefficient relations to function-based root/sign reasoning). | Resolved as inventory omission | These are continuity hypotheses only, not approved prerequisite edges. |
+| D-09 | Rechecked both 2026 policy-watch URLs on their official host sites. | Resolved for URL/content authenticity | The MOE policy calls for curriculum-standard improvement and twelve-year integrated design; the Institute item is a research/training notice, not a replacement standard. Retain both as watch items. |
+
+### Sources checked for post-review corrections
+
+- Junior-high official standard PDF (2022-05-09 corrected attachment): https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220510531636118932.pdf
+- Junior-high issuing notice and correction note: https://www.moe.gov.cn/srcsite/A26/s8001/202204/t20220420_619921.html
+- Senior-high official standard PDF (2017 edition, revised 2020): https://www.ictr.edu.cn/Uploads/File/2025/02/07/3.%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%EF%BC%882017%E5%B9%B4%E7%89%882020%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.20250207213419.pdf
+- MOE 2026-12-02 policy: https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1778/202612/t20261202_1460472.html
+- Institute 2026-12-03 research activity: https://www.ictr.edu.cn/news/gong/detail/6658.html
+
+**Gate decision:** NORTHSTAR-001 is closed for the purpose of starting NORTHSTAR-002 draft work, with D-07 explicitly carried forward. No reviewer sign-off has been fabricated or altered.
