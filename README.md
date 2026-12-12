@@ -14,7 +14,7 @@ The project is building and validating the first interactive quadratic-function 
 - **DR-004:** V1 is a one-way mathematical reasoning instruction experience. Student response collection, adaptive tutoring, and student profiles are not V1 requirements.
 - **DR-005:** Long-term coverage spans junior-high and senior-high mathematics; senior-high students are the primary users; the mainland China national curriculum standards are the baseline; knowledge is organized in a unified textbook-independent graph with textbook mappings.
 
-The current `product/northstar-v1-scope.md` sets quadratic functions as the initial V1 topic boundary. DR-005 does not expand that release boundary.
+**DR-006 (approved 2026-12-12) supersedes the quadratic-functions-only V1 topic boundary:** V1 targets Grade 10 students and covers junior-high prerequisite mathematics through Grade 10 mathematics. Quadratic functions remain a technical validation module. The one-way explanation experience and V1 non-goals remain in force. Expanded coverage is a scope decision, not a claim that implementation is complete.
 
 ## Repository structure
 
