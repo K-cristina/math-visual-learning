@@ -87,7 +87,7 @@ Identify and verify the official mainland China national mathematics curriculum 
 - Source register: `curriculum/sources/curriculum-source-register.md`
 - Requirements extraction: `curriculum/requirements-extraction-log.md`
 - Independent review checklist: `curriculum/review/northstar-001-teacher-review-checklist.md`
-- Official junior-high PDF: https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582346895190.pdf
+- Official junior-high PDF: https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220510531636118932.pdf
 - Official senior-high PDF: https://www.ictr.edu.cn/Uploads/File/2025/02/07/3.%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%EF%BC%882017%E5%B9%B4%E7%89%882020%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.20250207213419.pdf
 - Current junior-high catalog: https://www.ictr.edu.cn/download_center/ywjy.html
 - Current senior-high catalog: https://www.ictr.edu.cn/download_center/put.html
