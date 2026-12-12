@@ -69,6 +69,17 @@ The master branch was inspected before implementation.
 - GitHub Actions run 48936363607 for current HEAD 777b8b29c9a8a0e8c33164486250c657518bfeda completed successfully. npm install, npm test, and npm run build all passed.
 - The added test suite covers valid upward/downward parabolas, repeated roots, decimals, omitted unit coefficients, repeated like terms, malformed input, coefficient bounds, numerical stability for roots of very different magnitudes, small-number formatting, and graph-axis visibility.
 
-## Next stage after this gate
+## Natural-language input and server-side reasoning interface
 
-Only after the current expression-based prototype passes its technical and mathematical quality gate should work proceed to natural-language problem input and a server-side reasoning interface. The server must validate structured model output against deterministic mathematics; no model API key may be exposed to the browser.
+- Accept one simplified-Chinese text problem containing exactly one explicit `y = ...` or `f(x) = ...` quadratic expression.
+- Preserve the original problem and record the extracted expression's source span.
+- Return typed `success`, `needs_clarification`, `unsupported`, or `failed` states.
+- Keep reasoning behind a provider-neutral `ReasoningProvider` interface. The first implementation is deterministic and rule-based; no model provider has been selected or connected.
+- Return structured interpretation, structure, strategy, reasoning steps, conclusions, and graph geometry.
+- Do not support image input, word-problem modeling, inequalities, multiple-function intersections, or multi-turn tutoring in this slice.
+- Mark all generated explanations as `draft`; no teacher review or release approval is implied.
+
+## Current validation evidence
+
+- Expression-based quality gate passed on the prior branch head: GitHub Actions run 48936483883, including install, unit tests, and production build.
+- New API and UI integration requires its own CI pass and endpoint tests before acceptance.
