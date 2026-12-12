@@ -326,3 +326,16 @@ This scope is derived from:
 - DR-004: approved one-way V1 scope, optional static thinking prompts, explicit non-goals, and mathematical quality gates.
 
 If this document conflicts with DR-004, DR-004 governs V1 scope. If a later approved decision changes V1 scope, update this document and its dependent tasks together.
+
+
+## 15. Approved scope amendment — DR-006 (2026-12-12)
+
+DR-006 supersedes the quadratic-functions-only V1 topic boundary in Sections 9 and 12. Northstar V1 now targets Grade 10 students and covers junior-high prerequisite mathematics through Grade 10 mathematics. Quadratic functions remain an existing technical validation module, not the sole V1 topic.
+
+The one-way explanation experience and existing non-goals remain in force. The expanded curriculum scope does not approve student profiles, mastery tracking, adaptive paths, required answer submission, or multi-turn tutoring.
+
+A topic is supported only when curriculum traceability, representative problem coverage, all relevant capability contracts, mathematical correctness, teaching quality, and implementation/regression evidence are demonstrated. A knowledge-graph node alone does not establish product support.
+
+This document remains a draft pending Foundation 001: the complete coverage inventory, knowledge-to-capability matrix, current-code gap analysis, representative evaluation set, and revised controlled-release gate. Do not treat the expanded scope as implemented or release-ready.
+
+Authority: [DR-006](../decisions/DR-006-v1-curriculum-capability-expansion.md).
