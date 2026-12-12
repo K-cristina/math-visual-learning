@@ -93,15 +93,16 @@ Explicitly unsupported:
 ## Current evidence
 
 - Original repository audit baseline: master HEAD `ae8d0c2cad5b9a6582bc7435e2c21a9901a14d5f`.
-- The expression-only prototype was merged through PR #3. PR #3 was merged at commit `3aa21b9f26be0560ec79637b3eafb3913780161b`.
-- The natural-language/API follow-up is on `northstar-mvp-001/interactive-quadratic-prototype`, after the PR #3 merge.
-- GitHub Actions run `48937263343` for current code head `c396130d6c5f55dcf7e549c26499b2f34d391178` completed successfully:
+- The expression-only prototype was merged through PR #3.
+- The natural-language/API implementation is on `northstar-mvp-001/interactive-quadratic-prototype`; latest validated head is `844f983e7c764a7bd4b2aee54855fe38f75d488e`.
+- Follow-up PR #11 contains the local HTTP server factory, HTTP integration tests, server build configuration, and dependency/CI hardening.
+- GitHub Actions run `48937621077` completed successfully for the latest branch head:
   - `npm install`: passed
   - dependency audit: 0 vulnerabilities
-  - Vitest: 3 test files, 28 tests passed
+  - Vitest: 3 test files, 30 tests passed
   - `npm run build`: passed
 - HTTP integration tests cover health, successful natural-language reasoning, empty input, and non-JSON requests.
-- Provider tests cover expression extraction, provenance, clarification, multiple functions, unsupported inequalities, and preservation of original text.
+- Provider tests cover expression extraction, source-span provenance, clarification, multiple functions, unsupported inequalities, preservation of original text, discriminant, extremum, range, and roots.
 - No manual browser smoke test or student usability test has been performed.
 - No model provider has been selected or connected.
 
