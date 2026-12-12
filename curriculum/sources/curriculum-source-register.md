@@ -13,7 +13,7 @@ This register identifies the national mathematics curriculum standards used as N
 
 | Source ID | Stage | Formal title / edition | Issuing authority | Issuing notice | Direct standard document | Status |
 |---|---|---|---|---|---|---|
-| CN-MATH-JH-2022 | Junior high (grades 7–9; fourth stage under the six-three system) | 《义务教育数学课程标准（2022年版）》 | Ministry of Education of the PRC | https://www.moe.gov.cn/srcsite/A26/s8001/202204/t20220420_619921.html | https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582346895190.pdf | Official 2022 edition; Ministry notice identifies the 2022-05-09 corrected attachment as the authoritative version |
+| CN-MATH-JH-2022 | Junior high (grades 7–9; fourth stage under the six-three system) | 《义务教育数学课程标准（2022年版）》 | Ministry of Education of the PRC | https://www.moe.gov.cn/srcsite/A26/s8001/202204/t20220420_619921.html | https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220510531636118932.pdf | Official 2022 edition; Ministry notice identifies the 2022-05-09 corrected attachment as the authoritative version |
 | CN-MATH-SH-2020R | Senior high | 《普通高中数学课程标准（2017年版2020年修订）》 | Ministry of Education of the PRC | https://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html | https://www.ictr.edu.cn/Uploads/File/2025/02/07/3.%E6%99%AE%E9%80%9A%E9%AB%98%E4%B8%AD%E6%95%B0%E5%AD%A6%E8%AF%BE%E7%A8%8B%E6%A0%87%E5%87%86%EF%BC%882017%E5%B9%B4%E7%89%882020%E5%B9%B4%E4%BF%AE%E8%AE%A2%EF%BC%89.20250207213419.pdf | Official 2017 edition revised in 2020; listed in the Institute's current resource center |
 
 ## Junior-high source evidence
@@ -21,7 +21,7 @@ This register identifies the national mathematics curriculum standards used as N
 - Issuing notice: 《教育部关于印发义务教育课程方案和课程标准（2022年版）的通知》, 教材〔2022〕2号, dated 2022-03-25; notice page published 2022-04-21.
 - The notice states that the revised compulsory-education curriculum standards take effect from the 2022 autumn semester.
 - The attachment list explicitly identifies 《义务教育数学课程标准（2022年版）》 and adds the note “以此为准 2022年5月9日”. This correction note must be retained in the source record.
-- Ministry-hosted standard PDF: https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582346895190.pdf
+- Ministry-hosted standard PDF: https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220510531636118932.pdf
 - Current resource-center listing: https://www.ictr.edu.cn/download_center/ywjy.html
 - The standard's table of contents identifies junior-high content on printed pages 53–79, academic quality on pages 80–83, and implementation guidance from page 84.
 - Verification status: issuing notice, authoritative Ministry PDF, and current resource-center listing located and cross-checked.
@@ -66,7 +66,7 @@ For the current Northstar baseline, use the 2022 junior-high mathematics standar
 ## Official and primary references
 
 - Ministry notice, compulsory-education standards: https://www.moe.gov.cn/srcsite/A26/s8001/202204/t20220420_619921.html
-- Ministry PDF, junior-high mathematics standard: https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220420582346895190.pdf
+- Ministry PDF, junior-high mathematics standard: https://www.moe.gov.cn/srcsite/A26/s8001/202204/W020220510531636118932.pdf
 - Institute catalogue, compulsory-education standards: https://www.ictr.edu.cn/download_center/ywjy.html
 - Ministry notice, senior-high standards: https://www.moe.gov.cn/srcsite/A26/s8001/202006/t20200603_462199.html
 - Institute catalogue, senior-high standards: https://www.ictr.edu.cn/download_center/put.html
