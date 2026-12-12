@@ -34,6 +34,13 @@ describe("deterministic quadratic reasoning provider", () => {
     expect(output.uncertainty.length).toBeGreaterThan(0);
   });
 
+  it("supports requests for x-axis intersections", async () => {
+    const output = await provider.reason(submission("求函数 y=x²-4x+3 与 x 轴的交点。"));
+    expect(output.status).toBe("success");
+    expect(output.data?.target).toContain("roots");
+    expect(output.data?.conclusion.roots).toEqual([1, 3]);
+  });
+
   it("returns unsupported for quadratic inequalities in this first text slice", async () => {
     const output = await provider.reason(submission("解不等式 y = x² - 4x + 3 > 0。"));
     expect(output.status).toBe("unsupported");
