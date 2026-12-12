@@ -1,6 +1,6 @@
 # Northstar Curriculum Source Register
 
-- Register version: 0.3
+- Register version: 0.4
 - Last checked: 2026-12-12
 - Decision baseline: DR-005
 - Status: Official standard documents and current catalog entries verified; no later replacement mathematics standard identified in the sources checked. Human review recorded as Approved with corrections; post-review correction pass completed; D-07 printed-page audit remains open.
