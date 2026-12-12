@@ -1,7 +1,7 @@
 # NORTHSTAR-001 — Curriculum Source Register and Requirements Extraction
 
 - Task ID: NORTHSTAR-001
-- Status: AI extraction complete — independent mathematics-teacher review pending
+- Status: AI extraction and correction pass complete — human review recorded as Approved with corrections; one low-severity page audit remains open (D-07)
 - Priority: P0 — stage entry task
 - Owner: Project owner / AI work partner
 - Started: 2026-12-11
@@ -71,7 +71,7 @@ Identify and verify the official mainland China national mathematics curriculum 
 - [x] No textbook sequence is treated as the canonical knowledge order.
 - [x] Page references and known limitations are documented.
 - [x] Independent teacher review package is prepared.
-- [ ] Independent mathematics-teacher review and sign-off completed.
+- [x] Independent mathematics-teacher review and sign-off recorded (ktn, Senior Teacher, 2026-12-12; Approved with corrections).
 
 ## Current source findings (2026-12-12)
 
@@ -94,12 +94,20 @@ Identify and verify the official mainland China national mathematics curriculum 
 - 2026 policy watch item: https://www.moe.gov.cn/jyb_xxgk/moe_1777/moe_1778/202612/t20261202_1460472.html
 - 2026 Institute research notice: https://www.ictr.edu.cn/news/gong/detail/6658.html
 
-## Remaining human decision / blocker
+## Post-review correction status (2026-12-12)
 
-Independent mathematics-teacher review has not been performed. Do not fabricate reviewer identity, approval, or sign-off.
+Human review is recorded in `curriculum/review/northstar-001-teacher-review-checklist.md`:
+- Reviewer recorded: ktn, Senior Teacher.
+- Review date: 2026-12-12.
+- Outcome: Approved with corrections.
+- The reviewer's stated blockers D-01 and D-03 have been corrected in requirements-extraction-log.md v0.4.
+- D-04, D-05, D-06 and D-09 have been checked against the cited official sources and addressed.
+- D-02 has been corrected.
+- D-08 has been addressed by adding candidate continuity links X-08–X-10.
+- D-07 remains open as a low-severity printed-page audit. Its ranges have not been silently edited or marked verified.
 
-The AI extraction deliverables are ready. The task remains open for external review. Before NORTHSTAR-002 freezes the coverage matrix, the project owner must arrange a qualified mathematics/curriculum reviewer to complete the checklist and resolve any blocking issues.
+The human review is not being represented as unconditional approval. The original review findings and sign-off remain preserved. NORTHSTAR-002 may prepare a draft matrix using the corrected inventory, but it must carry the D-07 caveat and must not promote candidate modules or continuity hypotheses to canonical nodes/edges without the later review gates.
 
 ## Exit decision
 
-NORTHSTAR-001's AI research, source registration, unit/topic-level extraction and traceability package are complete. The task is not marked fully closed until independent mathematics-teacher review is recorded. Completion of this task does not automatically complete NORTHSTAR-002 or approve the canonical knowledge graph.
+NORTHSTAR-001's bounded source research, unit/topic-level extraction, recorded human review, and correction pass are complete with one low-severity follow-up (D-07). The task is closed for entry into NORTHSTAR-002 draft coverage-matrix work, not as a claim that every printed page range or every atomic knowledge point has been independently verified. NORTHSTAR-002 must retain the D-07 caveat. Completion does not approve the canonical knowledge graph or expand the quadratic-function V1 boundary.
