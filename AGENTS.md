@@ -30,7 +30,7 @@ The current V1 scope document sets quadratic functions as the initial V1 topic b
 - Keep mathematical logic independent from visualization.
 - Do not force visualizations or multiple solution paths.
 - Never claim a test, review, or task passed without evidence.
-- Report incomplete work honestly.
+- Report incomplete work honestly.\n- Prefer the smallest end-to-end user-facing slice that shortens the distance from product problem to validated user value.\n- Treat `product-support/` workstreams as parallel support; do not block the MVP on full curriculum or knowledge-graph completion unless a specific feature requires it.
 
 ## 3. Task Contract
 

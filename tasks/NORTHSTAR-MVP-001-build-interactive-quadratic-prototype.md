@@ -1,6 +1,6 @@
 # NORTHSTAR-MVP-001 — Build the First Interactive Quadratic-Function Reasoning Prototype
 
-- Status: In Progress — baseline CI passed; parser, numerical analysis, graph-axis, and explanation-quality hardening committed; revalidation pending
+- Status: In Progress — expression prototype quality gate passed; natural-language text input and provider-neutral server reasoning API implemented; current integration CI pending
 - Priority: P0
 - Governing decisions: DR-004 and DR-005
 - Owner: Project owner / AI work partner

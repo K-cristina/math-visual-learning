@@ -52,7 +52,7 @@ math-visual-learning/
 
 ## Northstar MVP-001 prototype
 
-The first interactive quadratic-function prototype is being developed on the `northstar-mvp-001/interactive-quadratic-prototype` branch.
+The first interactive quadratic-function prototype is being developed on the `northstar-mvp-001/interactive-quadratic-prototype` branch. It now includes a local text-reasoning API behind a provider-neutral interface.
 
 Local commands:
 
@@ -63,4 +63,4 @@ npm test
 npm run build
 ```
 
-The initial slice supports a constrained quadratic expression in the form `y = ax² + bx + c`. It demonstrates deterministic analysis, a structured rule-based explanation, and a graph generated from the same coefficients. It is not yet a general natural-language AI solver.
+The current text slice accepts a Chinese problem containing one explicit `y = ...` or `f(x) = ...` quadratic function. The server returns a typed interpretation, structure, strategy, reasoning steps, deterministic calculations, and graph geometry. It does not yet support word-problem modeling, image input, inequalities, multiple functions, or a model-backed provider.
