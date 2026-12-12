@@ -32,6 +32,13 @@ describe("quadratic analyzer", () => {
     expect(result.c).toBe(-1);
   });
 
+  it("accepts explicit multiplication symbols", () => {
+    const result = analyze("y=2*x²+3*x+1");
+    expect(result.a).toBe(2);
+    expect(result.b).toBe(3);
+    expect(result.c).toBe(1);
+  });
+
   it("combines repeated like terms", () => {
     const result = analyze("x²+x²-4x+3");
     expect(result.a).toBe(2);

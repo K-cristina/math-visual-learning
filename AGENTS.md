@@ -32,7 +32,7 @@ The current V1 scope document sets quadratic functions as the initial V1 topic b
 - Never claim a test, review, or task passed without evidence.
 - Report incomplete work honestly.
 - Prefer the smallest end-to-end user-facing slice that shortens the distance from product problem to validated user value.
-- Treat `product-support/` workstreams as parallel support; do not block the MVP on full curriculum or knowledge-graph completion unless a specific feature requires it.\n- Prefer the smallest end-to-end user-facing slice that shortens the distance from product problem to validated user value.\n- Treat `product-support/` workstreams as parallel support; do not block the MVP on full curriculum or knowledge-graph completion unless a specific feature requires it.
+- Treat `product-support/` workstreams as parallel support; do not block the MVP on full curriculum or knowledge-graph completion unless a specific feature requires it.- Prefer the smallest end-to-end user-facing slice that shortens the distance from product problem to validated user value.- Treat `product-support/` workstreams as parallel support; do not block the MVP on full curriculum or knowledge-graph completion unless a specific feature requires it.
 
 ## 3. Task Contract
 

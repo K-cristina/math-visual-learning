@@ -18,8 +18,20 @@ describe("deterministic quadratic reasoning provider", () => {
     expect(output.data?.analysis.h).toBe(2);
     expect(output.data?.analysis.k).toBe(-1);
     expect(output.data?.conclusion.roots).toEqual([1, 3]);
+    expect(output.data?.conclusion.discriminant).toBe(4);
+    expect(output.data?.conclusion.extremum).toEqual({ kind: "minimum", value: -1 });
+    expect(output.data?.conclusion.range).toBe("y ≥ -1");
     expect(output.data?.review_status).toBe("draft");
     expect(output.provenance[0].text).toBe("x² - 4x + 3");
+  });
+
+  it("derives the maximum and range for a downward parabola", async () => {
+    const output = await provider.reason(submission("已知 y=-2x²+4x-5，求最大值和值域。"));
+    expect(output.status).toBe("success");
+    expect(output.data?.conclusion.vertex).toEqual({ x: 1, y: -3 });
+    expect(output.data?.conclusion.extremum).toEqual({ kind: "maximum", value: -3 });
+    expect(output.data?.conclusion.range).toBe("y ≤ -3");
+    expect(output.data?.conclusion.roots).toBeNull();
   });
 
   it("returns needs_clarification when no explicit function is present", async () => {
